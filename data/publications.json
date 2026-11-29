@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "OpenAlex",
-  "last_full_refresh_at": "2026-11-22T10:39:02.769369Z",
+  "last_full_refresh_at": "2026-11-29T11:24:59.860186Z",
   "author_roster_signature": "e489e25869967bed2529cda6d2dc94a82688d40ef77b0ad12d092990e4d06352",
   "queried_author_ids": [
     "A5000582003",
@@ -33,7 +33,7 @@
       "author_ids": [
         "A5089972466"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 9,
       "status": "complete"
     },
@@ -41,7 +41,7 @@
       "author_ids": [
         "A5069560062"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 5,
       "status": "complete"
     },
@@ -49,15 +49,15 @@
       "author_ids": [
         "A5104181387"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 7,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 8,
       "status": "complete"
     },
     "emanuele-ballarin": {
       "author_ids": [
         "A5122991001"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 7,
       "status": "complete"
     },
@@ -65,7 +65,7 @@
       "author_ids": [
         "A5035003258"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 17,
       "status": "complete"
     },
@@ -73,7 +73,7 @@
       "author_ids": [
         "A5003851001"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 53,
       "status": "complete"
     },
@@ -81,7 +81,7 @@
       "author_ids": [
         "A5021345394"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 24,
       "status": "complete"
     },
@@ -89,7 +89,7 @@
       "author_ids": [
         "A5083456765"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 98,
       "status": "complete"
     },
@@ -97,7 +97,7 @@
       "author_ids": [
         "A5099860126"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 2,
       "status": "complete"
     },
@@ -105,15 +105,15 @@
       "author_ids": [
         "A5034260726"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 267,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 268,
       "status": "complete"
     },
     "pietro-novelli": {
       "author_ids": [
         "A5050747663"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 23,
       "status": "complete"
     },
@@ -121,23 +121,23 @@
       "author_ids": [
         "A5017463552"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 46,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 47,
       "status": "complete"
     },
     "vladimir-kostic": {
       "author_ids": [
         "A5109598009"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 7,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 4,
       "status": "complete"
     },
     "daniel-rodrigues": {
       "author_ids": [
         "A5025124468"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 20,
       "status": "complete"
     },
@@ -145,23 +145,23 @@
       "author_ids": [
         "A5126083601"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 2,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 3,
       "status": "complete"
     },
     "timothee-devergne": {
       "author_ids": [
         "A5003642841"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 13,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 14,
       "status": "complete"
     },
     "pedro-buigues": {
       "author_ids": [
         "A5069069176"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 8,
       "status": "complete"
     },
@@ -169,16 +169,16 @@
       "author_ids": [
         "A5042803641"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 9,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 12,
       "status": "complete"
     },
     "andrea-paudice": {
       "author_ids": [
         "A5031096722"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
-      "works_count": 32,
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
+      "works_count": 33,
       "status": "complete"
     },
     "jordan-patracone": {
@@ -186,7 +186,7 @@
         "A5006434696",
         "A5094235262"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 34,
       "status": "complete"
     },
@@ -194,7 +194,7 @@
       "author_ids": [
         "A5000582003"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 20,
       "status": "complete"
     },
@@ -202,13 +202,37 @@
       "author_ids": [
         "A5036642346"
       ],
-      "last_successful_refresh_at": "2026-11-22T10:39:02.769369Z",
+      "last_successful_refresh_at": "2026-11-29T11:24:59.860186Z",
       "works_count": 21,
       "status": "complete"
     }
   },
   "mapping_warnings": [],
   "records": [
+    {
+      "id": "https://openalex.org/W7225866389",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W7225866389",
+      "doi": "10.1016/j.esmorw.2026.100836",
+      "title": "21P Foundation models provide reliable features to microenvironment analysis in digital pathology",
+      "publication_year": 2026,
+      "publication_date": "2026-11-01",
+      "type": "article",
+      "authors": [
+        "Daniel Guimarães Tiezzi",
+        "Alek Fröhlich",
+        "J.A.R. De Andrade",
+        "L.D.M. Coletti"
+      ],
+      "member_ids": [
+        "alek-frohlich"
+      ],
+      "venue": "ESMO Real World Data and Digital Oncology",
+      "landing_page_url": "https://doi.org/10.1016/j.esmorw.2026.100836",
+      "open_access_url": "https://doi.org/10.1016/j.esmorw.2026.100836",
+      "is_retracted": false,
+      "cited_by_count": 0
+    },
     {
       "id": "https://openalex.org/W7125905524",
       "source": "OpenAlex",
@@ -234,44 +258,6 @@
       "cited_by_count": 0
     },
     {
-      "id": "https://openalex.org/W4398229971",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4398229971",
-      "doi": "10.48550/arxiv.2610.20120",
-      "title": "A Bregman Proximal Viewpoint on Neural Operators",
-      "publication_year": 2026,
-      "publication_date": "2026-10-14",
-      "type": "preprint",
-      "authors": [
-        "Mezidi, Abdel-Rahim",
-        "Patracone, Jordan",
-        "Saverio Salzo",
-        "Amaury Habrard",
-        "Massimiliano Pontil",
-        "Rémi Emonet",
-        "Marc Sebban"
-      ],
-      "member_ids": [
-        "jordan-patracone",
-        "massimiliano-pontil",
-        "saverio-salzo"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2610.20120",
-      "open_access_url": "https://arxiv.org/abs/2610.20120",
-      "is_retracted": false,
-      "cited_by_count": 1,
-      "alternate_locations": [
-        {
-          "id": "https://openalex.org/W7212416237",
-          "source_url": "https://openalex.org/W7212416237",
-          "venue": "IRIS Research product catalog (Sapienza University of Rome)",
-          "doi": null,
-          "open_access_url": null
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W7169798721",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W7169798721",
@@ -289,7 +275,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2607.15980",
       "open_access_url": "https://arxiv.org/abs/2607.15980",
       "is_retracted": false,
@@ -335,7 +321,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2610.21103",
       "open_access_url": "https://arxiv.org/abs/2610.21103",
       "is_retracted": false,
@@ -365,7 +351,7 @@
       "landing_page_url": "https://doi.org/10.1137/24m1632097",
       "open_access_url": "http://arxiv.org/abs/2312.17348",
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 7
     },
     {
       "id": "https://openalex.org/W7140329804",
@@ -389,7 +375,7 @@
       "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c256585cb41de955198b9268cdc480d4-Abstract-Conference.html",
       "open_access_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c256585cb41de955198b9268cdc480d4-Abstract-Conference.html",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W7221492388",
@@ -433,7 +419,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2607.04869",
       "open_access_url": "https://arxiv.org/abs/2607.04869",
       "is_retracted": false,
@@ -463,6 +449,31 @@
       "cited_by_count": 0
     },
     {
+      "id": "https://openalex.org/W7238808941",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W7238808941",
+      "doi": "10.5281/zenodo.23941512",
+      "title": "AdaGrad and Universality in Composite Optimization: Failure and a Remedy",
+      "publication_year": 2026,
+      "publication_date": "2026-01-01",
+      "type": "conference-paper",
+      "authors": [
+        "Matia Bojovic",
+        "Saverio Salzo",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "massimiliano-pontil",
+        "matia-bojovic",
+        "saverio-salzo"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "landing_page_url": "https://doi.org/10.5281/zenodo.23941512",
+      "open_access_url": "https://doi.org/10.5281/zenodo.23941512",
+      "is_retracted": false,
+      "cited_by_count": 0
+    },
+    {
       "id": "https://openalex.org/W7166732171",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W7166732171",
@@ -481,7 +492,7 @@
         "matia-bojovic",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.29893",
       "open_access_url": "https://arxiv.org/abs/2606.29893",
       "is_retracted": false,
@@ -506,7 +517,7 @@
         "matia-bojovic",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2602.13112",
       "open_access_url": "https://arxiv.org/abs/2602.13112",
       "is_retracted": false,
@@ -554,7 +565,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.08457",
       "open_access_url": "https://arxiv.org/abs/2611.08457",
       "is_retracted": false,
@@ -706,7 +717,7 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2605.01621",
       "open_access_url": "https://arxiv.org/abs/2605.01621",
       "is_retracted": false,
@@ -834,7 +845,7 @@
       "member_ids": [
         "luca-romeo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2605.28176",
       "open_access_url": "https://arxiv.org/abs/2605.28176",
       "is_retracted": false,
@@ -850,7 +861,7 @@
       "publication_date": "2026-10-14",
       "type": "article",
       "authors": [
-        "Vitor P. Matias",
+        "Vitor Pereira Matias",
         "Daniel Perazzo",
         "Vinícius da Silva",
         "Alberto Barbosa Raposo",
@@ -892,6 +903,30 @@
       "cited_by_count": 0
     },
     {
+      "id": "https://openalex.org/W4414981027",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4414981027",
+      "doi": "10.48550/arxiv.2510.06028",
+      "title": "Generalization of Gibbs and Langevin Monte Carlo Algorithms in the Interpolation Regime",
+      "publication_year": 2026,
+      "publication_date": "2026-09-29",
+      "type": "conference-paper",
+      "authors": [
+        "Andreas Maurer",
+        "Erfan Mirzaei",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "erfan-mirzaei",
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/maurer26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/maurer26a.html",
+      "is_retracted": false,
+      "cited_by_count": 1
+    },
+    {
       "id": "https://openalex.org/W7225695334",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W7225695334",
@@ -912,7 +947,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.12696",
       "open_access_url": "https://arxiv.org/abs/2611.12696",
       "is_retracted": false,
@@ -931,14 +966,13 @@
         "Thibaut Germain",
         "Sami Chemlal",
         "Rémi Flamary",
-        "Vladimir R. Kostic",
+        "Vladimir Kostić",
         "Karim Lounici"
       ],
       "member_ids": [
-        "karim-lounici",
-        "vladimir-kostic"
+        "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2605.18276",
       "open_access_url": "https://arxiv.org/abs/2605.18276",
       "is_retracted": false,
@@ -961,7 +995,7 @@
       "member_ids": [
         "arya-akhavan"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2607.07249",
       "open_access_url": "https://arxiv.org/abs/2607.07249",
       "is_retracted": false,
@@ -1015,7 +1049,7 @@
       "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/03382840834c7fbdc1e882fac11904d6-Abstract-Conference.html",
       "open_access_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/03382840834c7fbdc1e882fac11904d6-Abstract-Conference.html",
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W7213584742",
@@ -1065,7 +1099,7 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2602.23076",
       "open_access_url": "http://arxiv.org/abs/2602.23076",
       "is_retracted": false,
@@ -1104,7 +1138,7 @@
       "landing_page_url": "https://doi.org/10.21105/joss.10342",
       "open_access_url": "https://doi.org/10.21105/joss.10342",
       "is_retracted": false,
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7161064952",
@@ -1137,7 +1171,7 @@
         "massimiliano-pontil",
         "timothee-devergne"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2610.01522",
       "open_access_url": "https://arxiv.org/abs/2610.01522",
       "is_retracted": false,
@@ -1150,8 +1184,8 @@
       "doi": "10.48550/arxiv.2602.11920",
       "title": "Learning Conditional Averages",
       "publication_year": 2026,
-      "publication_date": "2026-02-12",
-      "type": "preprint",
+      "publication_date": "2026-06-29",
+      "type": "conference-paper",
       "authors": [
         "Marco Bressan",
         "Nataly Brukhim",
@@ -1164,8 +1198,8 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2602.11920",
+      "venue": "Conference on Learning Theory",
+      "landing_page_url": "https://proceedings.mlr.press/v336/bressan26a.html",
       "open_access_url": "http://arxiv.org/abs/2602.11920",
       "is_retracted": false,
       "cited_by_count": 0
@@ -1190,7 +1224,7 @@
         "daniel-rodrigues",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2609.35598",
       "open_access_url": "https://arxiv.org/abs/2609.35598",
       "is_retracted": false,
@@ -1238,7 +1272,7 @@
       "member_ids": [
         "arya-akhavan"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2608.24450",
       "open_access_url": "https://arxiv.org/abs/2608.24450",
       "is_retracted": false,
@@ -1287,7 +1321,7 @@
         "daniel-ordonez",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2605.12228",
       "open_access_url": "https://arxiv.org/abs/2605.12228",
       "is_retracted": false,
@@ -1414,7 +1448,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2609.35429",
       "open_access_url": "https://arxiv.org/abs/2609.35429",
       "is_retracted": false,
@@ -1467,7 +1501,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.24151",
       "open_access_url": "https://arxiv.org/abs/2611.24151",
       "is_retracted": false,
@@ -1492,7 +1526,7 @@
       "member_ids": [
         "lisa-cuneo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2610.40088",
       "open_access_url": "https://arxiv.org/abs/2610.40088",
       "is_retracted": false,
@@ -1516,11 +1550,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.24879",
       "open_access_url": "https://arxiv.org/abs/2606.24879",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W7225404137",
@@ -1541,7 +1575,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.07773",
       "open_access_url": "https://arxiv.org/abs/2611.07773",
       "is_retracted": false,
@@ -1562,7 +1596,7 @@
         "Rafael Ayllón-Gavilán",
         "Víctor-Manuel Vargas",
         "P. A. Gutiérrez",
-        "C. Hervás-Martínez",
+        "César Hervás‐Martínez",
         "Luca Romeo"
       ],
       "member_ids": [
@@ -1575,14 +1609,44 @@
       "cited_by_count": 1
     },
     {
+      "id": "https://openalex.org/W4416956326",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4416956326",
+      "doi": "10.48550/arxiv.2512.00919",
+      "title": "Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression",
+      "publication_year": 2026,
+      "publication_date": "2026-09-29",
+      "type": "conference-paper",
+      "authors": [
+        "Dimitri Meunier",
+        "Jakub Wornbard",
+        "Vladimir Kostić",
+        "Antoine Moulin",
+        "Alek Fröhlich",
+        "Karim Lounici",
+        "Massimiliano Pontil",
+        "Arthur Gretton"
+      ],
+      "member_ids": [
+        "alek-frohlich",
+        "karim-lounici",
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/meunier26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/meunier26a.html",
+      "is_retracted": false,
+      "cited_by_count": 2
+    },
+    {
       "id": "https://openalex.org/W7128392898",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W7128392898",
       "doi": "10.48550/arxiv.2602.06902",
       "title": "Parameter-free Dynamic Regret: Time-varying Movement Costs, Delayed Feedback, and Memory",
       "publication_year": 2026,
-      "publication_date": "2026-02-06",
-      "type": "preprint",
+      "publication_date": "2026-09-29",
+      "type": "conference-paper",
       "authors": [
         "Hao Qiu",
         "Andrew Jacobsen",
@@ -1592,11 +1656,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2602.06902",
-      "open_access_url": "https://arxiv.org/abs/2602.06902",
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/qiu26k.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/qiu26k.html",
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W7172177828",
@@ -1624,7 +1688,7 @@
       "landing_page_url": "https://pure.au.dk/portal/en/publications/840daf36-d07b-4f1e-b8fb-c5e85e7f56d5",
       "open_access_url": "https://pure.au.dk/portal/en/publications/840daf36-d07b-4f1e-b8fb-c5e85e7f56d5",
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W7161929750",
@@ -1666,11 +1730,40 @@
       "member_ids": [
         "jordan-patracone"
       ],
-      "venue": "HAL",
-      "landing_page_url": "https://hal.science/hal-05647774v1",
-      "open_access_url": "https://hal.science/hal-05647774v1",
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/mezidi26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/mezidi26a.html",
       "is_retracted": false,
       "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W4415035561",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4415035561",
+      "doi": "10.48550/arxiv.2505.19809",
+      "title": "Representation Learning for Equivariant Inference with Guarantees",
+      "publication_year": 2026,
+      "publication_date": "2026-09-29",
+      "type": "conference-paper",
+      "authors": [
+        "Daniel Ordoñez-Apraez",
+        "Vladimir Kostić",
+        "Alek Fröhlich",
+        "Vivien Brandt",
+        "Karim Lounici",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "alek-frohlich",
+        "daniel-ordonez",
+        "karim-lounici",
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/ordonez-apraez26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/ordonez-apraez26a.html",
+      "is_retracted": false,
+      "cited_by_count": 3
     },
     {
       "id": "https://openalex.org/W7119899776",
@@ -1723,7 +1816,7 @@
         "massimiliano-pontil",
         "pietro-novelli"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.21271",
       "open_access_url": "https://arxiv.org/abs/2606.21271",
       "is_retracted": false,
@@ -1748,7 +1841,7 @@
       "member_ids": [
         "emanuele-ballarin"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.13310",
       "open_access_url": "https://arxiv.org/abs/2606.13310",
       "is_retracted": false,
@@ -1771,32 +1864,9 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2601.11265",
       "open_access_url": "http://arxiv.org/abs/2601.11265",
-      "is_retracted": false,
-      "cited_by_count": 2
-    },
-    {
-      "id": "https://openalex.org/W7127280647",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W7127280647",
-      "doi": "10.48550/arxiv.2602.01721",
-      "title": "Scalable Pseudospectral Analysis via Low-Rank Approximations of Dynamical Systems",
-      "publication_year": 2026,
-      "publication_date": "2026-02-02",
-      "type": "preprint",
-      "authors": [
-        "Vladimir R. Kostic",
-        "Dragana Lj. Cvetković",
-        "Ljiljana Cvetković"
-      ],
-      "member_ids": [
-        "vladimir-kostic"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2602.01721",
-      "open_access_url": "https://arxiv.org/abs/2602.01721",
       "is_retracted": false,
       "cited_by_count": 2
     },
@@ -1825,7 +1895,7 @@
       "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d55265321be68a6a346b082eafb593b-Abstract-Conference.html",
       "open_access_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d55265321be68a6a346b082eafb593b-Abstract-Conference.html",
       "is_retracted": false,
-      "cited_by_count": 8
+      "cited_by_count": 12
     },
     {
       "id": "https://openalex.org/W7163065427",
@@ -1849,7 +1919,7 @@
       "member_ids": [
         "lisa-cuneo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2605.31426",
       "open_access_url": "https://arxiv.org/abs/2605.31426",
       "is_retracted": false,
@@ -1874,7 +1944,7 @@
       "member_ids": [
         "pietro-novelli"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.15495",
       "open_access_url": "https://arxiv.org/abs/2606.15495",
       "is_retracted": false,
@@ -1887,8 +1957,8 @@
       "doi": "10.48550/arxiv.2602.08026",
       "title": "Sharp analysis of linear ensemble sampling",
       "publication_year": 2026,
-      "publication_date": "2026-02-08",
-      "type": "preprint",
+      "publication_date": "2026-06-29",
+      "type": "conference-paper",
       "authors": [
         "David Janz",
         "Arya Akhavan",
@@ -1897,9 +1967,33 @@
       "member_ids": [
         "arya-akhavan"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2602.08026",
-      "open_access_url": "https://arxiv.org/abs/2602.08026",
+      "venue": "Conference on Learning Theory",
+      "landing_page_url": "https://proceedings.mlr.press/v336/janz26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v336/janz26a.html",
+      "is_retracted": false,
+      "cited_by_count": 2
+    },
+    {
+      "id": "https://openalex.org/W7238874992",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W7238874992",
+      "doi": "10.48550/arxiv.2611.27922",
+      "title": "Sharp Last-Iterate Bounds for the Stochastic subGradient Method",
+      "publication_year": 2026,
+      "publication_date": "2026-11-20",
+      "type": "preprint",
+      "authors": [
+        "Guglielmo Beretta",
+        "Tommaso Cesari",
+        "Roberto Colomboni",
+        "Andrea Paudice"
+      ],
+      "member_ids": [
+        "andrea-paudice"
+      ],
+      "venue": "arXiv",
+      "landing_page_url": "https://arxiv.org/abs/2611.27922",
+      "open_access_url": "https://arxiv.org/abs/2611.27922",
       "is_retracted": false,
       "cited_by_count": 0
     },
@@ -1921,7 +2015,7 @@
       "member_ids": [
         "arya-akhavan"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2607.12938",
       "open_access_url": "https://arxiv.org/abs/2607.12938",
       "is_retracted": false,
@@ -1945,7 +2039,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2610.32740",
       "open_access_url": "https://arxiv.org/abs/2610.32740",
       "is_retracted": false,
@@ -2020,9 +2114,32 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.24562",
       "open_access_url": "https://arxiv.org/abs/2611.24562",
+      "is_retracted": false,
+      "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W7240057832",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W7240057832",
+      "doi": "10.26434/chemrxiv.15012814/v1",
+      "title": "The ensemble dynamics of protein folding, the case of Trp-cage",
+      "publication_year": 2026,
+      "publication_date": "2026-11-26",
+      "type": "preprint",
+      "authors": [
+        "Jaehoon Yang",
+        "Timothée Devergne",
+        "Michele Parrinello"
+      ],
+      "member_ids": [
+        "timothee-devergne"
+      ],
+      "venue": "ChemRxiv",
+      "landing_page_url": "https://doi.org/10.26434/chemrxiv.15012814/v1",
+      "open_access_url": "https://doi.org/10.26434/chemrxiv.15012814/v1",
       "is_retracted": false,
       "cited_by_count": 0
     },
@@ -2069,11 +2186,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2606.03851",
       "open_access_url": "https://arxiv.org/abs/2606.03851",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W7125910376",
@@ -2110,20 +2227,49 @@
       "publication_date": "2026-09-20",
       "type": "article",
       "authors": [
-        "Vladimir R. Kostic",
+        "Vladimir Kostić",
         "Karim Lounici",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "karim-lounici",
-        "massimiliano-pontil",
-        "vladimir-kostic"
+        "massimiliano-pontil"
       ],
       "venue": "Numerical Linear Algebra with Applications",
       "landing_page_url": "https://doi.org/10.1002/nla.70120",
       "open_access_url": "http://arxiv.org/abs/2602.09791",
       "is_retracted": false,
       "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W7117141207",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W7117141207",
+      "doi": "10.48550/arxiv.2512.19510",
+      "title": "Toward Scalable and Valid Conditional Independence Testing with Spectral Representations",
+      "publication_year": 2026,
+      "publication_date": "2026-09-29",
+      "type": "conference-paper",
+      "authors": [
+        "Alek Fröhlich",
+        "Vladimir R. Kostic",
+        "Karim Lounici",
+        "Daniel Perazzo",
+        "Daniel Tiezzi",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "alek-frohlich",
+        "daniel-rodrigues",
+        "karim-lounici",
+        "massimiliano-pontil",
+        "vladimir-kostic"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v306/frohlich26a.html",
+      "open_access_url": "https://proceedings.mlr.press/v306/frohlich26a.html",
+      "is_retracted": false,
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W7225746547",
@@ -2143,7 +2289,7 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2611.10268",
       "open_access_url": "https://arxiv.org/abs/2611.10268",
       "is_retracted": false,
@@ -2193,11 +2339,11 @@
       "member_ids": [
         "emanuele-ballarin"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2601.06597",
       "open_access_url": "https://arxiv.org/abs/2601.06597",
       "is_retracted": false,
-      "cited_by_count": 4,
+      "cited_by_count": 6,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7153621101",
@@ -2226,7 +2372,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2610.28058",
       "open_access_url": "https://arxiv.org/abs/2610.28058",
       "is_retracted": false,
@@ -2250,11 +2396,49 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2602.07279",
       "open_access_url": "http://arxiv.org/abs/2602.07279",
       "is_retracted": false,
       "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W4398229971",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4398229971",
+      "doi": "10.48550/arxiv.2610.20120",
+      "title": "A Bregman Proximal Viewpoint on Neural Operators",
+      "publication_year": 2025,
+      "publication_date": "2025-10-06",
+      "type": "conference-paper",
+      "authors": [
+        "Mezidi, Abdel-Rahim",
+        "Patracone, Jordan",
+        "Saverio Salzo",
+        "Amaury Habrard",
+        "Massimiliano Pontil",
+        "Rémi Emonet",
+        "Marc Sebban"
+      ],
+      "member_ids": [
+        "jordan-patracone",
+        "massimiliano-pontil",
+        "saverio-salzo"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v267/mezidi25a.html",
+      "open_access_url": "https://proceedings.mlr.press/v267/mezidi25a.html",
+      "is_retracted": false,
+      "cited_by_count": 2,
+      "alternate_locations": [
+        {
+          "id": "https://openalex.org/W7212416237",
+          "source_url": "https://openalex.org/W7212416237",
+          "venue": "IRIS Research product catalog (Sapienza University of Rome)",
+          "doi": null,
+          "open_access_url": null
+        }
+      ]
     },
     {
       "id": "https://openalex.org/W7140310435",
@@ -2313,7 +2497,7 @@
       ],
       "venue": "Diabetes Research and Clinical Practice",
       "landing_page_url": "https://doi.org/10.1016/j.diabres.2025.112900",
-      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S0168822725009143?via=ihub",
+      "open_access_url": null,
       "is_retracted": false,
       "cited_by_count": 4
     },
@@ -2383,11 +2567,11 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2506.14665",
       "open_access_url": "https://arxiv.org/abs/2506.14665",
       "is_retracted": false,
-      "cited_by_count": 79
+      "cited_by_count": 83
     },
     {
       "id": "https://openalex.org/W4416287530",
@@ -2396,8 +2580,8 @@
       "doi": "10.48550/arxiv.2507.07826",
       "title": "An Empirical Bernstein Inequality for Dependent Data in Hilbert Spaces and Applications",
       "publication_year": 2025,
-      "publication_date": "2025-07-10",
-      "type": "preprint",
+      "publication_date": "2025-04-23",
+      "type": "conference-paper",
       "authors": [
         "Erfan Mirzaei",
         "Maurer, Andreas",
@@ -2408,11 +2592,11 @@
         "erfan-mirzaei",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2507.07826",
-      "open_access_url": "http://arxiv.org/abs/2507.07826",
+      "venue": "International Conference on Artificial Intelligence and Statistics",
+      "landing_page_url": "https://proceedings.mlr.press/v258/mirzaei25a.html",
+      "open_access_url": "https://proceedings.mlr.press/v258/mirzaei25a.html",
       "is_retracted": false,
-      "cited_by_count": 2
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4415024586",
@@ -2502,7 +2686,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2502.00380",
       "open_access_url": "http://arxiv.org/abs/2502.00380",
       "is_retracted": false,
@@ -2528,7 +2712,7 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/085713-2799",
-      "open_access_url": "http://arxiv.org/abs/2511.12760",
+      "open_access_url": "https://doi.org/10.52202/085713-2799",
       "is_retracted": false,
       "cited_by_count": 3
     },
@@ -2580,9 +2764,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/085713-5141",
-      "open_access_url": "http://arxiv.org/abs/2502.10297",
+      "open_access_url": "https://doi.org/10.52202/085713-5141",
       "is_retracted": false,
-      "cited_by_count": 109
+      "cited_by_count": 120
     },
     {
       "id": "https://openalex.org/W4413870465",
@@ -2668,7 +2852,7 @@
       "type": "article",
       "authors": [
         "Emanuele Ballarin",
-        "Diana Chisholm",
+        "Diana A. Chisholm",
         "Andrea Smirne",
         "Mauro Paternostro",
         "Fabio Anselmi",
@@ -2701,7 +2885,7 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2506.23186",
       "open_access_url": "http://arxiv.org/abs/2506.23186",
       "is_retracted": false,
@@ -2731,7 +2915,7 @@
       "landing_page_url": "https://openreview.net/forum?id=JhYbGiFn3Y",
       "open_access_url": "https://openreview.net/forum?id=JhYbGiFn3Y",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 16
     },
     {
       "id": "https://openalex.org/W4417133155",
@@ -2740,7 +2924,7 @@
       "doi": "10.48550/arxiv.2506.07595",
       "title": "Exploiting Curvature in Online Convex Optimization with Delayed Feedback",
       "publication_year": 2025,
-      "publication_date": "2025-06-09",
+      "publication_date": "2025-10-06",
       "type": "conference-paper",
       "authors": [
         "Hao Qiu",
@@ -2754,7 +2938,7 @@
       "landing_page_url": "https://air.unimi.it/handle/2434/1208315",
       "open_access_url": "https://air.unimi.it/handle/2434/1208315",
       "is_retracted": false,
-      "cited_by_count": 8
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W7117141180",
@@ -2836,7 +3020,7 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/085713-5118",
-      "open_access_url": "http://arxiv.org/abs/2510.09537",
+      "open_access_url": "https://doi.org/10.52202/085713-5118",
       "is_retracted": false,
       "cited_by_count": 8
     },
@@ -2915,30 +3099,6 @@
       "cited_by_count": 4
     },
     {
-      "id": "https://openalex.org/W4414981027",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4414981027",
-      "doi": "10.48550/arxiv.2510.06028",
-      "title": "Generalization of Gibbs and Langevin Monte Carlo Algorithms in the Interpolation Regime",
-      "publication_year": 2025,
-      "publication_date": "2025-10-07",
-      "type": "preprint",
-      "authors": [
-        "Maurer, Andreas",
-        "Erfan Mirzaei",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "erfan-mirzaei",
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2510.06028",
-      "open_access_url": "https://arxiv.org/abs/2510.06028",
-      "is_retracted": false,
-      "cited_by_count": 1
-    },
-    {
       "id": "https://openalex.org/W4416123304",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W4416123304",
@@ -2954,11 +3114,11 @@
       "member_ids": [
         "arya-akhavan"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2503.02131",
       "open_access_url": "http://arxiv.org/abs/2503.02131",
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W4414746430",
@@ -2986,7 +3146,7 @@
       "landing_page_url": "https://doi.org/10.1561/2200000088",
       "open_access_url": "http://arxiv.org/abs/2410.22854",
       "is_retracted": false,
-      "cited_by_count": 123
+      "cited_by_count": 133
     },
     {
       "id": "https://openalex.org/W4412064243",
@@ -3039,6 +3199,35 @@
       "open_access_url": null,
       "is_retracted": false,
       "cited_by_count": 3
+    },
+    {
+      "id": "https://openalex.org/W4403995953",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4403995953",
+      "doi": "10.48550/arxiv.2410.14477",
+      "title": "Laplace Transform Based Low-Complexity Learning of Continuous Markov Semigroups",
+      "publication_year": 2025,
+      "publication_date": "2025-10-06",
+      "type": "conference-paper",
+      "authors": [
+        "Vladimir Kostić",
+        "Karim Lounici",
+        "Hélène Halconruy",
+        "Timothée Devergne",
+        "Pietro Novelli",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "karim-lounici",
+        "massimiliano-pontil",
+        "pietro-novelli",
+        "timothee-devergne"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v267/kostic25a.html",
+      "open_access_url": "https://proceedings.mlr.press/v267/kostic25a.html",
+      "is_retracted": false,
+      "cited_by_count": 9
     },
     {
       "id": "https://openalex.org/W7106528779",
@@ -3150,7 +3339,7 @@
       "landing_page_url": "https://doi.org/10.1177/02783649241282422",
       "open_access_url": "https://hdl.handle.net/2117/432753",
       "is_retracted": false,
-      "cited_by_count": 38
+      "cited_by_count": 43
     },
     {
       "id": "https://openalex.org/W4416098782",
@@ -3159,8 +3348,8 @@
       "doi": "10.48550/arxiv.2505.05287",
       "title": "Morphologically Symmetric Reinforcement Learning for Ambidextrous Bimanual Manipulation",
       "publication_year": 2025,
-      "publication_date": "2025-05-08",
-      "type": "preprint",
+      "publication_date": "2025-10-07",
+      "type": "conference-paper",
       "authors": [
         "Zechu Li",
         "Yufeng Jin",
@@ -3172,11 +3361,11 @@
       "member_ids": [
         "daniel-ordonez"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2505.05287",
+      "venue": "Conference on Robot Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v305/li25d.html",
       "open_access_url": "http://arxiv.org/abs/2505.05287",
       "is_retracted": false,
-      "cited_by_count": 11
+      "cited_by_count": 12
     },
     {
       "id": "https://openalex.org/W7223763050",
@@ -3213,36 +3402,6 @@
       "cited_by_count": 2
     },
     {
-      "id": "https://openalex.org/W4416956326",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4416956326",
-      "doi": "10.48550/arxiv.2512.00919",
-      "title": "Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression",
-      "publication_year": 2025,
-      "publication_date": "2025-11-30",
-      "type": "preprint",
-      "authors": [
-        "Dimitri Meunier",
-        "Jakub Wornbard",
-        "Vladimir Kostić",
-        "Antoine Moulin",
-        "Alek Fröhlich",
-        "Karim Lounici",
-        "Massimiliano Pontil",
-        "Arthur Gretton"
-      ],
-      "member_ids": [
-        "alek-frohlich",
-        "karim-lounici",
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2512.00919",
-      "open_access_url": "https://arxiv.org/abs/2512.00919",
-      "is_retracted": false,
-      "cited_by_count": 1
-    },
-    {
       "id": "https://openalex.org/W4409348627",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W4409348627",
@@ -3269,35 +3428,6 @@
       "cited_by_count": 5
     },
     {
-      "id": "https://openalex.org/W4415035561",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4415035561",
-      "doi": "10.48550/arxiv.2505.19809",
-      "title": "Representation Learning for Equivariant Inference with Guarantees",
-      "publication_year": 2025,
-      "publication_date": "2025-05-26",
-      "type": "preprint",
-      "authors": [
-        "Daniel Ordoñez-Apraez",
-        "Vladimir Kostić",
-        "Alek Fröhlich",
-        "Vivien Brandt",
-        "Karim Lounici",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "alek-frohlich",
-        "daniel-ordonez",
-        "karim-lounici",
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2505.19809",
-      "open_access_url": "https://arxiv.org/abs/2505.19809",
-      "is_retracted": false,
-      "cited_by_count": 2
-    },
-    {
       "id": "https://openalex.org/W4415102546",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W4415102546",
@@ -3317,9 +3447,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/085713-4698",
-      "open_access_url": "http://arxiv.org/abs/2503.09384",
+      "open_access_url": "https://doi.org/10.52202/085713-4698",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W4414798968",
@@ -3332,7 +3462,7 @@
       "type": "article",
       "authors": [
         "Ruohan Wang",
-        "Marco Ciccone",
+        "Marco Matteo Ciccone",
         "Massimiliano Pontil",
         "Carlo Ciliberto"
       ],
@@ -3368,7 +3498,7 @@
       "landing_page_url": "https://doi.org/10.1063/5.0246248",
       "open_access_url": "https://doi.org/10.26434/chemrxiv-2024-8752d-v2",
       "is_retracted": false,
-      "cited_by_count": 10
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W4416359244",
@@ -3385,7 +3515,7 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2511.12665",
       "open_access_url": "https://arxiv.org/abs/2511.12665",
       "is_retracted": false,
@@ -3412,39 +3542,9 @@
       "member_ids": [
         "giacomo-turri"
       ],
-      "venue": "eScholarship (California Digital Library)",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
       "landing_page_url": "https://escholarship.org/uc/item/4j34s4mt",
       "open_access_url": "https://escholarship.org/uc/item/4j34s4mt",
-      "is_retracted": false,
-      "cited_by_count": 0
-    },
-    {
-      "id": "https://openalex.org/W7117141207",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W7117141207",
-      "doi": "10.48550/arxiv.2512.19510",
-      "title": "Toward Scalable and Valid Conditional Independence Testing with Spectral Representations",
-      "publication_year": 2025,
-      "publication_date": "2025-12-22",
-      "type": "preprint",
-      "authors": [
-        "Alek Fröhlich",
-        "Vladimir R. Kostic",
-        "Karim Lounici",
-        "Daniel Perazzo",
-        "Daniel Tiezzi",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "alek-frohlich",
-        "daniel-rodrigues",
-        "karim-lounici",
-        "massimiliano-pontil",
-        "vladimir-kostic"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "https://arxiv.org/abs/2512.19510",
-      "open_access_url": "https://arxiv.org/abs/2512.19510",
       "is_retracted": false,
       "cited_by_count": 0
     },
@@ -3510,7 +3610,7 @@
       "doi": "10.48550/arxiv.2506.14673",
       "title": "Uniform Mean Estimation for Heavy-Tailed Distributions via Median-of-Means",
       "publication_year": 2025,
-      "publication_date": "2025-06-17",
+      "publication_date": "2025-10-06",
       "type": "conference-paper",
       "authors": [
         "Mikael Møller Høgsgaard",
@@ -3519,11 +3619,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": null,
-      "landing_page_url": "https://pure.au.dk/portal/en/publications/84096ac0-9f61-4e85-b390-64a8faa294c6",
-      "open_access_url": "http://arxiv.org/abs/2506.14673",
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v267/hogsgaard25a.html",
+      "open_access_url": "https://proceedings.mlr.press/v267/hogsgaard25a.html",
       "is_retracted": false,
-      "cited_by_count": 2
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4404573957",
@@ -3549,7 +3649,7 @@
       "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5a0ce3abb720b740419e193c87afd080-Abstract-Conference.html",
       "open_access_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5a0ce3abb720b740419e193c87afd080-Abstract-Conference.html",
       "is_retracted": false,
-      "cited_by_count": 57
+      "cited_by_count": 137
     },
     {
       "id": "https://openalex.org/W4415339611",
@@ -3594,7 +3694,7 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/085713-5161",
-      "open_access_url": "http://arxiv.org/abs/2506.01722",
+      "open_access_url": "https://doi.org/10.52202/085713-5161",
       "is_retracted": false,
       "cited_by_count": 2
     },
@@ -3635,20 +3735,21 @@
       "publication_date": "2024-06-09",
       "type": "preprint",
       "authors": [
-        "Akhavan, Arya",
+        "Arya Akhavan",
         "Karim Lounici",
         "Massimiliano Pontil",
         "Alexandre B. Tsybakov"
       ],
       "member_ids": [
+        "arya-akhavan",
         "karim-lounici",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2406.05714",
       "open_access_url": "http://arxiv.org/abs/2406.05714",
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W4401714017",
@@ -3720,11 +3821,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2406.10529",
       "open_access_url": "http://arxiv.org/abs/2406.10529",
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 8
     },
     {
       "id": "https://openalex.org/W4393965904",
@@ -3757,7 +3858,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10877-024-01157-y",
       "open_access_url": "https://doi.org/10.1007/s10877-024-01157-y",
       "is_retracted": false,
-      "cited_by_count": 54
+      "cited_by_count": 55
     },
     {
       "id": "https://openalex.org/W4403820306",
@@ -3777,7 +3878,7 @@
         "andrea-paudice",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2410.00573",
       "open_access_url": "http://arxiv.org/abs/2410.00573",
       "is_retracted": false,
@@ -3804,9 +3905,9 @@
       ],
       "venue": "Lecture notes in computer science",
       "landing_page_url": "https://doi.org/10.1007/978-3-031-70359-1_16",
-      "open_access_url": "https://inria.hal.science/hal-04518335v1/file/ECML2024-Girault.pdf",
+      "open_access_url": "https://inria.hal.science/hal-04518335",
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 7
     },
     {
       "id": "https://openalex.org/W4395055608",
@@ -3832,6 +3933,33 @@
       "open_access_url": "http://arxiv.org/abs/2308.01759",
       "is_retracted": false,
       "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W4390136440",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4390136440",
+      "doi": "10.48550/arxiv.2312.13426",
+      "title": "Consistent Long-Term Forecasting of Ergodic Dynamical Systems",
+      "publication_year": 2024,
+      "publication_date": "2024-07-08",
+      "type": "conference-paper",
+      "authors": [
+        "Prune Inzerilli",
+        "Vladimir Kostić",
+        "Karim Lounici",
+        "Pietro Novelli",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "karim-lounici",
+        "massimiliano-pontil",
+        "pietro-novelli"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v235/kostic24a.html",
+      "open_access_url": "https://proceedings.mlr.press/v235/kostic24a.html",
+      "is_retracted": false,
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4404179571",
@@ -3883,6 +4011,35 @@
       "cited_by_count": 4
     },
     {
+      "id": "https://openalex.org/W4389712899",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4389712899",
+      "doi": "10.48550/arxiv.2312.07457",
+      "title": "Dynamics Harmonic Analysis of Robotic Systems: Application in Data-Driven Koopman Modelling",
+      "publication_year": 2024,
+      "publication_date": "2024-06-11",
+      "type": "conference-paper",
+      "authors": [
+        "Daniel Ordoñez-Apraez",
+        "Vladimir Kostić",
+        "Giulio Turrisi",
+        "Pietro Novelli",
+        "Carlos Mastalli",
+        "Claudio Semini",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "daniel-ordonez",
+        "massimiliano-pontil",
+        "pietro-novelli"
+      ],
+      "venue": "Learning for Dynamics and Control",
+      "landing_page_url": "https://proceedings.mlr.press/v242/ordonez-apraez24a.html",
+      "open_access_url": "https://proceedings.mlr.press/v242/ordonez-apraez24a.html",
+      "is_retracted": false,
+      "cited_by_count": 5
+    },
+    {
       "id": "https://openalex.org/W4396821572",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W4396821572",
@@ -3899,11 +4056,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2405.00853",
       "open_access_url": "http://arxiv.org/abs/2405.00853",
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W4402169536",
@@ -4032,9 +4189,31 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/079017-2404",
-      "open_access_url": "http://arxiv.org/abs/2406.09028",
+      "open_access_url": "https://doi.org/10.52202/079017-2404",
       "is_retracted": false,
-      "cited_by_count": 17
+      "cited_by_count": 18
+    },
+    {
+      "id": "https://openalex.org/W4389714341",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4389714341",
+      "doi": "10.48550/arxiv.2312.07142",
+      "title": "General Tail Bounds for Non-Smooth Stochastic Mirror Descent",
+      "publication_year": 2024,
+      "publication_date": "2024-04-18",
+      "type": "conference-paper",
+      "authors": [
+        "Khaled Eldowa",
+        "Andrea Paudice"
+      ],
+      "member_ids": [
+        "andrea-paudice"
+      ],
+      "venue": "International Conference on Artificial Intelligence and Statistics",
+      "landing_page_url": "https://proceedings.mlr.press/v238/eldowa24a.html",
+      "open_access_url": "https://proceedings.mlr.press/v238/eldowa24a.html",
+      "is_retracted": false,
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W4403016912",
@@ -4088,7 +4267,7 @@
       "landing_page_url": "https://doi.org/10.1137/22m1536558",
       "open_access_url": "http://arxiv.org/abs/2208.08567",
       "is_retracted": false,
-      "cited_by_count": 20
+      "cited_by_count": 24
     },
     {
       "id": "https://openalex.org/W4400139200",
@@ -4204,35 +4383,6 @@
       "cited_by_count": 2
     },
     {
-      "id": "https://openalex.org/W4403995953",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4403995953",
-      "doi": "10.48550/arxiv.2410.14477",
-      "title": "Laplace Transform Based Low-Complexity Learning of Continuous Markov Semigroups",
-      "publication_year": 2024,
-      "publication_date": "2024-10-18",
-      "type": "preprint",
-      "authors": [
-        "Vladimir Kostić",
-        "Karim Lounici",
-        "Hélène Halconruy",
-        "Timothée Devergne",
-        "Pietro Novelli",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "karim-lounici",
-        "massimiliano-pontil",
-        "pietro-novelli",
-        "timothee-devergne"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2410.14477",
-      "open_access_url": "http://arxiv.org/abs/2410.14477",
-      "is_retracted": false,
-      "cited_by_count": 8
-    },
-    {
       "id": "https://openalex.org/W4384919596",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W4384919596",
@@ -4257,7 +4407,7 @@
       "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/eeab2e00835c71d64458ad1821e05664-Abstract-Conference.html",
       "open_access_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/eeab2e00835c71d64458ad1821e05664-Abstract-Conference.html",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 17
     },
     {
       "id": "https://openalex.org/W4391759526",
@@ -4308,9 +4458,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/079017-4377",
-      "open_access_url": "http://arxiv.org/abs/2405.12940",
+      "open_access_url": "https://doi.org/10.52202/079017-4377",
       "is_retracted": false,
-      "cited_by_count": 26
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W4405785545",
@@ -4342,7 +4492,7 @@
       "landing_page_url": "https://doi.org/10.1109/iros58592.2024.10802439",
       "open_access_url": "http://arxiv.org/abs/2403.17320",
       "is_retracted": false,
-      "cited_by_count": 54
+      "cited_by_count": 56
     },
     {
       "id": "https://openalex.org/W4399061280",
@@ -4412,11 +4562,11 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2407.14303",
       "open_access_url": "http://arxiv.org/abs/2407.14303",
       "is_retracted": false,
-      "cited_by_count": 9
+      "cited_by_count": 10
     },
     {
       "id": "https://openalex.org/W4402034372",
@@ -4465,18 +4615,18 @@
         "pietro-novelli",
         "vladimir-kostic"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2407.01171",
       "open_access_url": "http://arxiv.org/abs/2407.01171",
       "is_retracted": false,
-      "cited_by_count": 16,
+      "cited_by_count": 19,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W4415797473",
           "source_url": "https://openalex.org/W4415797473",
           "venue": "neural information processing systems",
           "doi": "10.52202/079017-1950",
-          "open_access_url": "https://discovery.ucl.ac.uk/id/eprint/10207215/"
+          "open_access_url": "https://doi.org/10.52202/079017-1950"
         }
       ]
     },
@@ -4501,11 +4651,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2412.08012",
       "open_access_url": "http://arxiv.org/abs/2412.08012",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4390480754",
@@ -4530,7 +4680,7 @@
       "landing_page_url": "https://doi.org/10.1109/access.2023.3349019",
       "open_access_url": "https://doi.org/10.1109/access.2023.3349019",
       "is_retracted": false,
-      "cited_by_count": 221
+      "cited_by_count": 223
     },
     {
       "id": "https://openalex.org/W4415795726",
@@ -4554,9 +4704,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/079017-3539",
-      "open_access_url": "http://arxiv.org/abs/2406.19861",
+      "open_access_url": "https://doi.org/10.52202/079017-3539",
       "is_retracted": false,
-      "cited_by_count": 9
+      "cited_by_count": 13
     },
     {
       "id": "https://openalex.org/W4405255197",
@@ -4584,7 +4734,7 @@
         "giacomo-turri",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "https://arxiv.org/abs/2412.07264",
       "open_access_url": "https://arxiv.org/abs/2412.07264",
       "is_retracted": false,
@@ -4691,7 +4841,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10957-024-02502-6",
       "open_access_url": "https://doi.org/10.1007/s10957-024-02502-6",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 17
     },
     {
       "id": "https://openalex.org/W7160568644",
@@ -4789,7 +4939,7 @@
         "Marco Castello",
         "Simonluca Piazza",
         "Irene Nepita",
-        "Luca Lanzano’",
+        "Luca L. Lanzanò",
         "Paolo Bianchini",
         "Giuseppe Vicidomini",
         "Alberto Diaspro"
@@ -4916,34 +5066,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-031-25891-6_42",
       "open_access_url": "http://arxiv.org/abs/2109.05539",
       "is_retracted": false,
-      "cited_by_count": 8
-    },
-    {
-      "id": "https://openalex.org/W4390136440",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4390136440",
-      "doi": "10.48550/arxiv.2312.13426",
-      "title": "Consistent Long-Term Forecasting of Ergodic Dynamical Systems",
-      "publication_year": 2023,
-      "publication_date": "2023-12-20",
-      "type": "preprint",
-      "authors": [
-        "Prune Inzerilli",
-        "Vladimir Kostić",
-        "Karim Lounici",
-        "Pietro Novelli",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "karim-lounici",
-        "massimiliano-pontil",
-        "pietro-novelli"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2312.13426",
-      "open_access_url": "http://arxiv.org/abs/2312.13426",
-      "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 9
     },
     {
       "id": "https://openalex.org/W4377043435",
@@ -5043,11 +5166,11 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2305.19036",
       "open_access_url": "http://arxiv.org/abs/2305.19036",
       "is_retracted": false,
-      "cited_by_count": 8
+      "cited_by_count": 13
     },
     {
       "id": "https://openalex.org/W4379654793",
@@ -5072,35 +5195,6 @@
       "open_access_url": null,
       "is_retracted": false,
       "cited_by_count": 10
-    },
-    {
-      "id": "https://openalex.org/W4389712899",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4389712899",
-      "doi": "10.48550/arxiv.2312.07457",
-      "title": "Dynamics Harmonic Analysis of Robotic Systems: Application in Data-Driven Koopman Modelling",
-      "publication_year": 2023,
-      "publication_date": "2023-12-12",
-      "type": "preprint",
-      "authors": [
-        "Daniel Ordoñez-Apraez",
-        "Vladimir Kostić",
-        "Giulio Turrisi",
-        "Pietro Novelli",
-        "Carlos Mastalli",
-        "Claudio Semini",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "daniel-ordonez",
-        "massimiliano-pontil",
-        "pietro-novelli"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2312.07457",
-      "open_access_url": "http://arxiv.org/abs/2312.07457",
-      "is_retracted": false,
-      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W4387500766",
@@ -5155,9 +5249,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/075280-3378",
-      "open_access_url": "http://arxiv.org/abs/2306.04520",
+      "open_access_url": "https://doi.org/10.52202/075280-3378",
       "is_retracted": false,
-      "cited_by_count": 31
+      "cited_by_count": 32
     },
     {
       "id": "https://openalex.org/W4323668121",
@@ -5183,29 +5277,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.asoc.2023.110191",
       "open_access_url": "https://doi.org/10.1016/j.asoc.2023.110191",
       "is_retracted": false,
-      "cited_by_count": 23
-    },
-    {
-      "id": "https://openalex.org/W4389714341",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4389714341",
-      "doi": "10.48550/arxiv.2312.07142",
-      "title": "General Tail Bounds for Non-Smooth Stochastic Mirror Descent",
-      "publication_year": 2023,
-      "publication_date": "2023-12-12",
-      "type": "preprint",
-      "authors": [
-        "Khaled Eldowa",
-        "Andrea Paudice"
-      ],
-      "member_ids": [
-        "andrea-paudice"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2312.07142",
-      "open_access_url": "http://arxiv.org/abs/2312.07142",
-      "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 24
     },
     {
       "id": "https://openalex.org/W4388512873",
@@ -5230,7 +5302,7 @@
       "landing_page_url": "https://hal.science/hal-04275558",
       "open_access_url": "https://hal.science/hal-04275558",
       "is_retracted": false,
-      "cited_by_count": 31
+      "cited_by_count": 35
     },
     {
       "id": "https://openalex.org/W4379409699",
@@ -5252,9 +5324,9 @@
       ],
       "venue": "Progress in probability",
       "landing_page_url": "https://doi.org/10.1007/978-3-031-26979-0",
-      "open_access_url": "https://repozytorium.uw.edu.pl//handle/item/128826",
+      "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 7
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4388294531",
@@ -5351,7 +5423,7 @@
       "landing_page_url": "http://dx.doi.org/10.56084/ulakesjmed.v3i2.865",
       "open_access_url": "http://dx.doi.org/10.56084/ulakesjmed.v3i2.865",
       "is_retracted": false,
-      "cited_by_count": 5
+      "cited_by_count": 6
     },
     {
       "id": "https://openalex.org/W4378375065",
@@ -5381,7 +5453,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.cag.2023.05.014",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 19
+      "cited_by_count": 22
     },
     {
       "id": "https://openalex.org/W4385061659",
@@ -5407,6 +5479,31 @@
       "open_access_url": "https://doi.org/10.1109/taffc.2023.3297270",
       "is_retracted": false,
       "cited_by_count": 2
+    },
+    {
+      "id": "https://openalex.org/W4221155608",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4221155608",
+      "doi": "10.48550/arxiv.2202.10066",
+      "title": "Multi-task Representation Learning with Stochastic Linear Bandits",
+      "publication_year": 2023,
+      "publication_date": "2023-04-11",
+      "type": "conference-paper",
+      "authors": [
+        "Cella, Leonardo",
+        "Karim Lounici",
+        "Pacreau, Grégoire",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "karim-lounici",
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Artificial Intelligence and Statistics",
+      "landing_page_url": "https://proceedings.mlr.press/v206/cella23a.html",
+      "open_access_url": "https://proceedings.mlr.press/v206/cella23a.html",
+      "is_retracted": false,
+      "cited_by_count": 20
     },
     {
       "id": "https://openalex.org/W4385234842",
@@ -5481,11 +5578,20 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2302.02941",
       "open_access_url": "http://arxiv.org/abs/2302.02941",
       "is_retracted": false,
-      "cited_by_count": 78
+      "cited_by_count": 160,
+      "alternate_locations": [
+        {
+          "id": "https://openalex.org/W7238602909",
+          "source_url": "https://openalex.org/W7238602909",
+          "venue": "International Conference on Machine Learning",
+          "doi": null,
+          "open_access_url": "https://proceedings.mlr.press/v202/di-giovanni23a.html"
+        }
+      ]
     },
     {
       "id": "https://openalex.org/W4378498571",
@@ -5505,18 +5611,18 @@
       "member_ids": [
         "emmanuel-esposito"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2305.15383",
       "open_access_url": "http://arxiv.org/abs/2305.15383",
       "is_retracted": false,
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7133228315",
           "source_url": "https://openalex.org/W7133228315",
           "venue": "neural information processing systems",
           "doi": "10.52202/075280-2000",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/075280-2000"
         }
       ]
     },
@@ -5608,7 +5714,7 @@
       "landing_page_url": "https://doi.org/10.3390/electronics12102338",
       "open_access_url": "https://doi.org/10.3390/electronics12102338",
       "is_retracted": false,
-      "cited_by_count": 33
+      "cited_by_count": 36
     },
     {
       "id": "https://openalex.org/W6996153154",
@@ -5653,7 +5759,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2306.00752",
       "open_access_url": "http://arxiv.org/abs/2306.00752",
       "is_retracted": false,
@@ -5664,7 +5770,7 @@
           "source_url": "https://openalex.org/W7133189089",
           "venue": "neural information processing systems",
           "doi": "10.52202/075280-3157",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/075280-3157"
         }
       ]
     },
@@ -5690,7 +5796,7 @@
       "landing_page_url": "https://doi.org/10.1109/tpami.2023.3328184",
       "open_access_url": "https://doi.org/10.1109/tpami.2023.3328184",
       "is_retracted": false,
-      "cited_by_count": 10
+      "cited_by_count": 9
     },
     {
       "id": "https://openalex.org/W4387756555",
@@ -5735,18 +5841,18 @@
         "massimiliano-pontil",
         "pietro-novelli"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2306.01589",
       "open_access_url": "http://arxiv.org/abs/2306.01589",
       "is_retracted": false,
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7133238918",
           "source_url": "https://openalex.org/W7133238918",
           "venue": "neural information processing systems",
           "doi": "10.52202/075280-1296",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/075280-1296"
         }
       ]
     },
@@ -5772,7 +5878,7 @@
       "landing_page_url": "https://doi.org/10.3758/s13423-023-02297-z",
       "open_access_url": "https://doi.org/10.3758/s13423-023-02297-z",
       "is_retracted": false,
-      "cited_by_count": 12
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W4282052470",
@@ -5784,19 +5890,20 @@
       "publication_date": "2022-05-27",
       "type": "conference-paper",
       "authors": [
-        "Akhavan, Arya",
+        "Arya Akhavan",
         "Evgenii Chzhen",
         "Massimiliano Pontil",
         "Alexandre B. Tsybakov"
       ],
       "member_ids": [
+        "arya-akhavan",
         "massimiliano-pontil"
       ],
       "venue": "HAL",
       "landing_page_url": "https://hal.science/hal-03782218",
       "open_access_url": "https://hal.science/hal-03782218",
       "is_retracted": false,
-      "cited_by_count": 16
+      "cited_by_count": 12
     },
     {
       "id": "https://openalex.org/W4283389038",
@@ -5823,7 +5930,7 @@
       "landing_page_url": "https://doi.org/10.1088/1741-2552/ac7ba8",
       "open_access_url": "https://doi.org/10.1088/1741-2552/ac7ba8",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W4292103798",
@@ -5843,7 +5950,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2208.06720",
       "open_access_url": "http://arxiv.org/abs/2208.06720",
       "is_retracted": false,
@@ -5873,7 +5980,7 @@
       "landing_page_url": "https://doi.org/10.1007/s00521-022-07050-6",
       "open_access_url": "https://doi.org/10.1007/s00521-022-07050-6",
       "is_retracted": false,
-      "cited_by_count": 40
+      "cited_by_count": 42
     },
     {
       "id": "https://openalex.org/W4281758395",
@@ -5919,7 +6026,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2209.03996",
       "open_access_url": "http://arxiv.org/abs/2209.03996",
       "is_retracted": false,
@@ -5930,7 +6037,7 @@
           "source_url": "https://openalex.org/W7133218157",
           "venue": "neural information processing systems",
           "doi": "10.52202/068431-2241",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/068431-2241"
         }
       ]
     },
@@ -5951,7 +6058,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2205.07860",
       "open_access_url": "http://arxiv.org/abs/2205.07860",
       "is_retracted": false,
@@ -6026,9 +6133,9 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "IRIS Research product catalog (Sapienza University of Rome)",
-      "landing_page_url": "https://hdl.handle.net/11573/1675277",
-      "open_access_url": "https://hdl.handle.net/11573/1675277",
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v162/frecon22a.html",
+      "open_access_url": "https://proceedings.mlr.press/v162/frecon22a.html",
       "is_retracted": false,
       "cited_by_count": 6
     },
@@ -6087,7 +6194,7 @@
       "landing_page_url": "https://doi.org/10.1021/acs.jctc.1c00924",
       "open_access_url": "https://doi.org/10.1021/acs.jctc.1c00924",
       "is_retracted": false,
-      "cited_by_count": 43
+      "cited_by_count": 42
     },
     {
       "id": "https://openalex.org/W4295163469",
@@ -6269,7 +6376,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.compind.2022.103786",
       "open_access_url": "https://doi.org/10.1016/j.compind.2022.103786",
       "is_retracted": false,
-      "cited_by_count": 27
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W4386470485",
@@ -6294,7 +6401,7 @@
       "landing_page_url": "http://dx.doi.org/10.1109/picst57299.2022.10238549",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4312744764",
@@ -6327,8 +6434,8 @@
       "doi": "10.48550/arxiv.2202.03926",
       "title": "Distribution Regression with Sliced Wasserstein Kernels",
       "publication_year": 2022,
-      "publication_date": "2022-02-08",
-      "type": "preprint",
+      "publication_date": "2022-06-28",
+      "type": "conference-paper",
       "authors": [
         "Dimitri Meunier",
         "Massimiliano Pontil",
@@ -6337,11 +6444,34 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2202.03926",
-      "open_access_url": "http://arxiv.org/abs/2202.03926",
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v162/meunier22b.html",
+      "open_access_url": "https://proceedings.mlr.press/v162/meunier22b.html",
       "is_retracted": false,
-      "cited_by_count": 10
+      "cited_by_count": 32
+    },
+    {
+      "id": "https://openalex.org/W4310515070",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W4310515070",
+      "doi": "10.48550/arxiv.2211.16457",
+      "title": "Estimating the minimizer and the minimum value of a regression function under passive design",
+      "publication_year": 2022,
+      "publication_date": "2022-11-29",
+      "type": "preprint",
+      "authors": [
+        "Arya Akhavan",
+        "Davit Gogolashvili",
+        "Alexandre B. Tsybakov"
+      ],
+      "member_ids": [
+        "arya-akhavan"
+      ],
+      "venue": "arXiv",
+      "landing_page_url": "http://arxiv.org/abs/2211.16457",
+      "open_access_url": "http://arxiv.org/abs/2211.16457",
+      "is_retracted": false,
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W4281393809",
@@ -6368,7 +6498,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10845-022-01960-x",
       "open_access_url": "https://doi.org/10.1007/s10845-022-01960-x",
       "is_retracted": false,
-      "cited_by_count": 363
+      "cited_by_count": 367
     },
     {
       "id": "https://openalex.org/W7133215511",
@@ -6392,9 +6522,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/068431-1771",
-      "open_access_url": "http://arxiv.org/abs/2206.03150",
+      "open_access_url": "https://doi.org/10.52202/068431-1771",
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 20
     },
     {
       "id": "https://openalex.org/W4221150585",
@@ -6413,11 +6543,11 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2202.01185",
       "open_access_url": "http://arxiv.org/abs/2202.01185",
       "is_retracted": false,
-      "cited_by_count": 28
+      "cited_by_count": 34
     },
     {
       "id": "https://openalex.org/W7160496877",
@@ -6499,18 +6629,18 @@
         "pietro-novelli",
         "vladimir-kostic"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2205.14027",
       "open_access_url": "http://arxiv.org/abs/2205.14027",
       "is_retracted": false,
-      "cited_by_count": 99,
+      "cited_by_count": 120,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7133211863",
           "source_url": "https://openalex.org/W7133211863",
           "venue": "neural information processing systems",
           "doi": "10.52202/068431-0290",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/068431-0290"
         }
       ]
     },
@@ -6529,7 +6659,7 @@
       "member_ids": [
         "pietro-novelli"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2211.06678",
       "open_access_url": "http://arxiv.org/abs/2211.06678",
       "is_retracted": false,
@@ -6555,9 +6685,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://doi.org/10.52202/068431-2520",
-      "open_access_url": "http://arxiv.org/abs/2210.04229",
+      "open_access_url": "https://doi.org/10.52202/068431-2520",
       "is_retracted": false,
-      "cited_by_count": 19
+      "cited_by_count": 20
     },
     {
       "id": "https://openalex.org/W4282813315",
@@ -6612,29 +6742,28 @@
       "cited_by_count": 12
     },
     {
-      "id": "https://openalex.org/W4221155608",
+      "id": "https://openalex.org/W3036581958",
       "source": "OpenAlex",
-      "source_url": "https://openalex.org/W4221155608",
-      "doi": "10.48550/arxiv.2202.10066",
-      "title": "Multi-task Representation Learning with Stochastic Linear Bandits",
+      "source_url": "https://openalex.org/W3036581958",
+      "doi": "10.48550/arxiv.2006.12938",
+      "title": "Multi-source Domain Adaptation via Weighted Joint Distributions Optimal Transport",
       "publication_year": 2022,
-      "publication_date": "2022-02-21",
-      "type": "preprint",
+      "publication_date": "2022-08-17",
+      "type": "conference-paper",
       "authors": [
-        "Cella, Leonardo",
-        "Karim Lounici",
-        "Pacreau, Grégoire",
+        "Rosanna Turrisi",
+        "Rémi Flamary",
+        "Alain Rakotomamonjy",
         "Massimiliano Pontil"
       ],
       "member_ids": [
-        "karim-lounici",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2202.10066",
-      "open_access_url": "http://arxiv.org/abs/2202.10066",
+      "venue": "Uncertainty in Artificial Intelligence",
+      "landing_page_url": "https://proceedings.mlr.press/v180/turrisi22a.html",
+      "open_access_url": "https://proceedings.mlr.press/v180/turrisi22a.html",
       "is_retracted": false,
-      "cited_by_count": 17
+      "cited_by_count": 34
     },
     {
       "id": "https://openalex.org/W3170706428",
@@ -6659,7 +6788,7 @@
       "landing_page_url": "https://openreview.net/forum?id=zwRX9kkKzj",
       "open_access_url": "https://openreview.net/forum?id=zwRX9kkKzj",
       "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 6
     },
     {
       "id": "https://openalex.org/W4286268364",
@@ -6689,7 +6818,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.diabres.2022.110013",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 81
+      "cited_by_count": 83
     },
     {
       "id": "https://openalex.org/W4304208799",
@@ -6741,7 +6870,7 @@
       "landing_page_url": "https://doi.org/10.3934/mine.2023053",
       "open_access_url": "https://doi.org/10.3934/mine.2023053",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 9
     },
     {
       "id": "https://openalex.org/W4294753102",
@@ -6761,7 +6890,7 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2209.00885",
       "open_access_url": "http://arxiv.org/abs/2209.00885",
       "is_retracted": false,
@@ -6778,7 +6907,7 @@
       "type": "preprint",
       "authors": [
         "Ruohan Wang",
-        "Marco Ciccone",
+        "Marco Matteo Ciccone",
         "Giulia Luise",
         "Andrew Yapp",
         "Massimiliano Pontil",
@@ -6788,7 +6917,7 @@
         "giulia-luise",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2210.05561",
       "open_access_url": "http://arxiv.org/abs/2210.05561",
       "is_retracted": false,
@@ -6811,7 +6940,7 @@
       "member_ids": [
         "jordan-patracone"
       ],
-      "venue": null,
+      "venue": "TechRxiv",
       "landing_page_url": "https://doi.org/10.36227/techrxiv.19398260.v1",
       "open_access_url": "https://doi.org/10.36227/techrxiv.19398260.v1",
       "is_retracted": false,
@@ -6820,7 +6949,7 @@
         {
           "id": "https://openalex.org/W4225322562",
           "source_url": "https://openalex.org/W4225322562",
-          "venue": null,
+          "venue": "TechRxiv",
           "doi": "10.36227/techrxiv.19398260",
           "open_access_url": "https://doi.org/10.36227/techrxiv.19398260"
         },
@@ -6903,7 +7032,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.healthpol.2022.12.001",
       "open_access_url": "https://doi.org/10.1016/j.healthpol.2022.12.001",
       "is_retracted": false,
-      "cited_by_count": 40
+      "cited_by_count": 43
     },
     {
       "id": "https://openalex.org/W3131332842",
@@ -6998,9 +7127,9 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10150637/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/124461dcd3571e6674ec4e0e140cc298-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/124461dcd3571e6674ec4e0e140cc298-Abstract.html",
       "is_retracted": false,
       "cited_by_count": 16
     },
@@ -7026,7 +7155,7 @@
       "landing_page_url": "https://doi.org/10.1109/jbhi.2021.3074206",
       "open_access_url": "https://hal.science/hal-04763776",
       "is_retracted": false,
-      "cited_by_count": 50
+      "cited_by_count": 48
     },
     {
       "id": "https://openalex.org/W3183778643",
@@ -7048,7 +7177,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.patcog.2021.108197",
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295058/",
       "is_retracted": false,
-      "cited_by_count": 57
+      "cited_by_count": 60
     },
     {
       "id": "https://openalex.org/W4206682107",
@@ -7099,7 +7228,7 @@
       "landing_page_url": "https://doi.org/10.1609/icwsm.v5i1.14175",
       "open_access_url": "https://doi.org/10.1609/icwsm.v5i1.14175",
       "is_retracted": false,
-      "cited_by_count": 521
+      "cited_by_count": 271
     },
     {
       "id": "https://openalex.org/W3162723814",
@@ -7146,7 +7275,7 @@
       "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10164243/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 15
+      "cited_by_count": 17
     },
     {
       "id": "https://openalex.org/W3134784053",
@@ -7195,7 +7324,7 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "HAL Portal Artxiker (Hindustan Aeronautics Limited (India))",
+      "venue": "HAL Portal Artxiker",
       "landing_page_url": "https://hal.archives-ouvertes.fr/hal-03132512",
       "open_access_url": "https://hal.archives-ouvertes.fr/hal-03132512",
       "is_retracted": false,
@@ -7217,11 +7346,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10150640/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/3e33b970f21d2fc65096871ea0d2c6e4-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/3e33b970f21d2fc65096871ea0d2c6e4-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 44
+      "cited_by_count": 48
     },
     {
       "id": "https://openalex.org/W3149223458",
@@ -7240,18 +7369,18 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2103.16277",
       "open_access_url": "http://arxiv.org/abs/2103.16277",
       "is_retracted": false,
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W7133229415",
           "source_url": "https://openalex.org/W7133229415",
           "venue": "neural information processing systems",
           "doi": "10.52202/068431-0019",
-          "open_access_url": null
+          "open_access_url": "https://doi.org/10.52202/068431-0019"
         }
       ]
     },
@@ -7272,11 +7401,34 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2112.00838",
       "open_access_url": "http://arxiv.org/abs/2112.00838",
       "is_retracted": false,
       "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W3007027445",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W3007027445",
+      "doi": "10.48550/arxiv.2002.08253",
+      "title": "Distance-Based Regularisation of Deep Networks for Fine-Tuning",
+      "publication_year": 2021,
+      "publication_date": "2021-05-03",
+      "type": "conference-paper",
+      "authors": [
+        "Henry Gouk",
+        "Timothy M. Hospedales",
+        "Massimiliano Pontil"
+      ],
+      "member_ids": [
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Learning Representations",
+      "landing_page_url": "https://openreview.net/forum?id=IFqrg1p5Bc",
+      "open_access_url": "https://openreview.net/forum?id=IFqrg1p5Bc",
+      "is_retracted": false,
+      "cited_by_count": 66
     },
     {
       "id": "https://openalex.org/W3212722972",
@@ -7285,8 +7437,8 @@
       "doi": "10.48550/arxiv.2102.01121",
       "title": "Distributed Zero-Order Optimization under Adversarial Noise",
       "publication_year": 2021,
-      "publication_date": "2021-02-01",
-      "type": "preprint",
+      "publication_date": "2021-12-06",
+      "type": "conference-paper",
       "authors": [
         "Arya Akhavan",
         "Massimiliano Pontil",
@@ -7296,11 +7448,11 @@
         "arya-akhavan",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2102.01121",
-      "open_access_url": "http://arxiv.org/abs/2102.01121",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/5487e79fa0ccd0b79e5d4a4c8ced005d-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/5487e79fa0ccd0b79e5d4a4c8ced005d-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 24
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W3200086106",
@@ -7320,7 +7472,7 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2109.07827",
       "open_access_url": "http://arxiv.org/abs/2109.07827",
       "is_retracted": false,
@@ -7365,11 +7517,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2102.00504",
       "open_access_url": "http://arxiv.org/abs/2102.00504",
       "is_retracted": false,
-      "cited_by_count": 20
+      "cited_by_count": 21
     },
     {
       "id": "https://openalex.org/W1534233039",
@@ -7393,7 +7545,7 @@
       "landing_page_url": "https://doi.org/10.1609/icwsm.v5i3.14212",
       "open_access_url": "https://doi.org/10.1609/icwsm.v5i3.14212",
       "is_retracted": false,
-      "cited_by_count": 182
+      "cited_by_count": 86
     },
     {
       "id": "https://openalex.org/W3147026906",
@@ -7417,7 +7569,7 @@
       "landing_page_url": "https://doi.org/10.1109/tase.2021.3069109",
       "open_access_url": "https://hdl.handle.net/11566/289740",
       "is_retracted": false,
-      "cited_by_count": 50
+      "cited_by_count": 51
     },
     {
       "id": "https://openalex.org/W3156033593",
@@ -7468,7 +7620,7 @@
       "landing_page_url": "https://doi.org/10.1109/jiot.2021.3073904",
       "open_access_url": "https://doi.org/10.1109/jiot.2021.3073904",
       "is_retracted": false,
-      "cited_by_count": 177
+      "cited_by_count": 178
     },
     {
       "id": "https://openalex.org/W3127297076",
@@ -7497,7 +7649,7 @@
       "landing_page_url": "https://doi.org/10.1038/s41598-021-82374-2",
       "open_access_url": "https://doi.org/10.1038/s41598-021-82374-2",
       "is_retracted": false,
-      "cited_by_count": 47
+      "cited_by_count": 48
     },
     {
       "id": "https://openalex.org/W3209322626",
@@ -7675,7 +7827,7 @@
       "landing_page_url": "https://doi.org/10.1039/d1sc02775a",
       "open_access_url": "https://doi.org/10.1039/d1sc02775a",
       "is_retracted": false,
-      "cited_by_count": 16
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W3169246815",
@@ -7694,7 +7846,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2106.04462",
       "open_access_url": "http://arxiv.org/abs/2106.04462",
       "is_retracted": false,
@@ -7717,7 +7869,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2102.08769",
       "open_access_url": "http://arxiv.org/abs/2102.08769",
       "is_retracted": false,
@@ -7743,7 +7895,7 @@
       "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10144632/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 21
+      "cited_by_count": 22
     },
     {
       "id": "https://openalex.org/W2981088122",
@@ -7780,7 +7932,7 @@
       "landing_page_url": "https://doi.org/10.1038/s41567-021-01327-8",
       "open_access_url": "http://arxiv.org/abs/1910.07893",
       "is_retracted": false,
-      "cited_by_count": 142
+      "cited_by_count": 143
     },
     {
       "id": "https://openalex.org/W3169350591",
@@ -7789,8 +7941,8 @@
       "doi": "10.48550/arxiv.2106.04913",
       "title": "On Margin-Based Cluster Recovery with Oracle Queries",
       "publication_year": 2021,
-      "publication_date": "2021-06-09",
-      "type": "preprint",
+      "publication_date": "2021-12-06",
+      "type": "conference-paper",
       "authors": [
         "Bressan, Marco",
         "Nicolò Cesa‐Bianchi",
@@ -7800,9 +7952,9 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2106.04913",
-      "open_access_url": "http://arxiv.org/abs/2106.04913",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/d46e1fcf4c07ce4a69ee07e4134bcef1-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/d46e1fcf4c07ce4a69ee07e4134bcef1-Abstract.html",
       "is_retracted": false,
       "cited_by_count": 8
     },
@@ -7860,13 +8012,13 @@
       "publication_date": "2021-02-11",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2102.06304",
       "open_access_url": "http://arxiv.org/abs/2102.06304",
       "is_retracted": false,
@@ -7888,7 +8040,7 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2101.01704",
       "open_access_url": "http://arxiv.org/abs/2101.01704",
       "is_retracted": false,
@@ -7901,8 +8053,8 @@
       "doi": "10.48550/arxiv.2108.04055",
       "title": "The Role of Global Labels in Few-Shot Classification and How to Infer Them",
       "publication_year": 2021,
-      "publication_date": "2021-08-09",
-      "type": "preprint",
+      "publication_date": "2021-12-06",
+      "type": "conference-paper",
       "authors": [
         "Ruohan Wang",
         "Massimiliano Pontil",
@@ -7911,11 +8063,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2108.04055",
-      "open_access_url": "http://arxiv.org/abs/2108.04055",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/e3b6fb0fd4df098162eede3313c54a8d-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/e3b6fb0fd4df098162eede3313c54a8d-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 20
     },
     {
       "id": "https://openalex.org/W3158005262",
@@ -7938,7 +8090,7 @@
       ],
       "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
       "landing_page_url": "https://doi.org/10.1109/icpr48806.2021.9413274",
-      "open_access_url": "https://hdl.handle.net/11573/1654511",
+      "open_access_url": "https://hal.science/hal-03774122",
       "is_retracted": false,
       "cited_by_count": 0
     },
@@ -7970,7 +8122,7 @@
       "landing_page_url": "https://doi.org/10.1109/jtehm.2020.3031107",
       "open_access_url": "https://doi.org/10.1109/jtehm.2020.3031107",
       "is_retracted": false,
-      "cited_by_count": 33
+      "cited_by_count": 32
     },
     {
       "id": "https://openalex.org/W3034360394",
@@ -8017,11 +8169,11 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2006.12648",
       "open_access_url": "http://arxiv.org/abs/2006.12648",
       "is_retracted": false,
-      "cited_by_count": 25
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W3134886360",
@@ -8093,7 +8245,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.sbi.2020.01.002",
       "open_access_url": "https://kclpure.kcl.ac.uk/portal/en/publications/3660f808-0425-418a-9ae5-bea850e81bfa",
       "is_retracted": false,
-      "cited_by_count": 38
+      "cited_by_count": 37
     },
     {
       "id": "https://openalex.org/W2938457678",
@@ -8135,34 +8287,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2011.07122",
       "open_access_url": "http://arxiv.org/abs/2011.07122",
       "is_retracted": false,
-      "cited_by_count": 21
-    },
-    {
-      "id": "https://openalex.org/W3007027445",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W3007027445",
-      "doi": "10.48550/arxiv.2002.08253",
-      "title": "Distance-Based Regularisation of Deep Networks for Fine-Tuning",
-      "publication_year": 2020,
-      "publication_date": "2020-02-19",
-      "type": "preprint",
-      "authors": [
-        "Henry Gouk",
-        "Timothy M. Hospedales",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2002.08253",
-      "open_access_url": "http://arxiv.org/abs/2002.08253",
-      "is_retracted": false,
-      "cited_by_count": 41
+      "cited_by_count": 27
     },
     {
       "id": "https://openalex.org/W3021463136",
@@ -8187,7 +8316,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.artmed.2020.101847",
       "open_access_url": "https://hdl.handle.net/11566/280099",
       "is_retracted": false,
-      "cited_by_count": 52
+      "cited_by_count": 53
     },
     {
       "id": "https://openalex.org/W3013988467",
@@ -8208,11 +8337,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2003.10482",
       "open_access_url": "http://arxiv.org/abs/2003.10482",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W3186794405",
@@ -8243,7 +8372,7 @@
       "title": "Estimating weighted areas under the ROC curve",
       "publication_year": 2020,
       "publication_date": "2020-01-01",
-      "type": "article",
+      "type": "conference-paper",
       "authors": [
         "Andreas Maurer",
         "Massimiliano Pontil"
@@ -8252,8 +8381,8 @@
         "massimiliano-pontil"
       ],
       "venue": "neural information processing systems",
-      "landing_page_url": "https://papers.nips.cc/paper/2020/file/5781a2637b476d781eb3134581b32044-Paper.pdf",
-      "open_access_url": null,
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/5781a2637b476d781eb3134581b32044-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/5781a2637b476d781eb3134581b32044-Abstract.html",
       "is_retracted": false,
       "cited_by_count": 7
     },
@@ -8264,8 +8393,8 @@
       "doi": "10.48550/arxiv.2006.04675",
       "title": "Exact Recovery of Mangled Clusters with Same-Cluster Queries",
       "publication_year": 2020,
-      "publication_date": "2020-06-08",
-      "type": "preprint",
+      "publication_date": "2020-12-06",
+      "type": "conference-paper",
       "authors": [
         "Bressan, Marco",
         "Nicolò Cesa‐Bianchi",
@@ -8275,11 +8404,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2006.04675",
-      "open_access_url": "http://arxiv.org/abs/2006.04675",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6950aa02ae8613af620668146dd11840-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6950aa02ae8613af620668146dd11840-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 16
+      "cited_by_count": 18
     },
     {
       "id": "https://openalex.org/W3035736653",
@@ -8288,8 +8417,8 @@
       "doi": "10.48550/arxiv.2006.07862",
       "title": "Exploiting Higher Order Smoothness in Derivative-free Optimization and Continuous Bandits",
       "publication_year": 2020,
-      "publication_date": "2020-06-14",
-      "type": "preprint",
+      "publication_date": "2020-12-06",
+      "type": "conference-paper",
       "authors": [
         "Arya Akhavan",
         "Massimiliano Pontil",
@@ -8299,11 +8428,11 @@
         "arya-akhavan",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2006.07862",
-      "open_access_url": "http://arxiv.org/abs/2006.07862",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6646b06b90bd13dabc11ddba01270d23-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6646b06b90bd13dabc11ddba01270d23-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 65
+      "cited_by_count": 66
     },
     {
       "id": "https://openalex.org/W3105580455",
@@ -8328,9 +8457,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "https://assets.amazon.science/36/8c/b7e3a27d4998be3cd4a3118cdd6f/exploiting-mmd-and-sinkhorn-divergences-for-fair-and-transferable-representation-learning.pdf",
-      "open_access_url": null,
+      "open_access_url": "https://assets.amazon.science/36/8c/b7e3a27d4998be3cd4a3118cdd6f/exploiting-mmd-and-sinkhorn-divergences-for-fair-and-transferable-representation-learning.pdf",
       "is_retracted": false,
-      "cited_by_count": 58
+      "cited_by_count": 56
     },
     {
       "id": "https://openalex.org/W3019370719",
@@ -8351,11 +8480,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "HAL",
-      "landing_page_url": "https://hal.science/hal-02501190",
-      "open_access_url": "https://hal.science/hal-02501190",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/ddd808772c035aed516d42ad3559be5f-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/ddd808772c035aed516d42ad3559be5f-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 29
+      "cited_by_count": 42
     },
     {
       "id": "https://openalex.org/W3102808026",
@@ -8364,8 +8493,8 @@
       "doi": "10.48550/arxiv.2006.07286",
       "title": "Fair Regression with Wasserstein Barycenters",
       "publication_year": 2020,
-      "publication_date": "2020-06-12",
-      "type": "preprint",
+      "publication_date": "2020-12-06",
+      "type": "conference-paper",
       "authors": [
         "Evgenii Chzhen",
         "Denis, Christophe",
@@ -8376,11 +8505,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2006.07286",
-      "open_access_url": "http://arxiv.org/abs/2006.07286",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/51cdbd2611e844ece5d80878eb770436-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/51cdbd2611e844ece5d80878eb770436-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 78
+      "cited_by_count": 107
     },
     {
       "id": "https://openalex.org/W3041937667",
@@ -8406,7 +8535,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.compbiomed.2020.103912",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 50
+      "cited_by_count": 52
     },
     {
       "id": "https://openalex.org/W3102837403",
@@ -8457,7 +8586,7 @@
       "landing_page_url": "https://doi.org/10.1109/ijcnn48605.2020.9206819",
       "open_access_url": "http://arxiv.org/abs/1901.10080",
       "is_retracted": false,
-      "cited_by_count": 61
+      "cited_by_count": 67
     },
     {
       "id": "https://openalex.org/W3046187644",
@@ -8477,11 +8606,11 @@
         "giulia-luise",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2007.14641",
       "open_access_url": "http://arxiv.org/abs/2007.14641",
       "is_retracted": false,
-      "cited_by_count": 25
+      "cited_by_count": 26
     },
     {
       "id": "https://openalex.org/W3089471696",
@@ -8505,7 +8634,7 @@
       "landing_page_url": "https://doi.org/10.1109/dsaa49011.2020.00015",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 33
+      "cited_by_count": 34
     },
     {
       "id": "https://openalex.org/W3005743304",
@@ -8531,7 +8660,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.patrec.2020.02.017",
       "open_access_url": "https://doi.org/10.1016/j.patrec.2020.02.017",
       "is_retracted": false,
-      "cited_by_count": 491
+      "cited_by_count": 510
     },
     {
       "id": "https://openalex.org/W3035736507",
@@ -8556,7 +8685,7 @@
       "landing_page_url": "https://doi.org/10.1109/access.2020.3001455",
       "open_access_url": "https://doi.org/10.1109/access.2020.3001455",
       "is_retracted": false,
-      "cited_by_count": 21
+      "cited_by_count": 22
     },
     {
       "id": "https://openalex.org/W3014430345",
@@ -8581,7 +8710,7 @@
       "landing_page_url": "https://doi.org/10.24963/ijcai.2020/293",
       "open_access_url": "https://doi.org/10.24963/ijcai.2020/293",
       "is_retracted": false,
-      "cited_by_count": 29
+      "cited_by_count": 31
     },
     {
       "id": "https://openalex.org/W3011434396",
@@ -8628,35 +8757,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2005.08531",
       "open_access_url": "http://arxiv.org/abs/2005.08531",
       "is_retracted": false,
-      "cited_by_count": 38
-    },
-    {
-      "id": "https://openalex.org/W3036581958",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W3036581958",
-      "doi": "10.48550/arxiv.2006.12938",
-      "title": "Multi-source Domain Adaptation via Weighted Joint Distributions Optimal Transport",
-      "publication_year": 2020,
-      "publication_date": "2020-06-23",
-      "type": "preprint",
-      "authors": [
-        "Rosanna Turrisi",
-        "Rémi Flamary",
-        "Alain Rakotomamonjy",
-        "Massimiliano Pontil"
-      ],
-      "member_ids": [
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2006.12938",
-      "open_access_url": "http://arxiv.org/abs/2006.12938",
-      "is_retracted": false,
-      "cited_by_count": 20
+      "cited_by_count": 51
     },
     {
       "id": "https://openalex.org/W3037674050",
@@ -8677,11 +8782,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2006.16218",
       "open_access_url": "http://arxiv.org/abs/2006.16218",
       "is_retracted": false,
-      "cited_by_count": 54
+      "cited_by_count": 39
     },
     {
       "id": "https://openalex.org/W3034226336",
@@ -8703,8 +8808,8 @@
         "saverio-salzo"
       ],
       "venue": "International Conference on Machine Learning",
-      "landing_page_url": "http://proceedings.mlr.press/v119/grazzi20a/grazzi20a.pdf",
-      "open_access_url": null,
+      "landing_page_url": "https://proceedings.mlr.press/v119/grazzi20a.html",
+      "open_access_url": "https://proceedings.mlr.press/v119/grazzi20a.html",
       "is_retracted": false,
       "cited_by_count": 181
     },
@@ -8725,7 +8830,7 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2012.03522",
       "open_access_url": "http://arxiv.org/abs/2012.03522",
       "is_retracted": false,
@@ -8738,8 +8843,8 @@
       "doi": "10.48550/arxiv.2007.05732",
       "title": "Online Parameter-Free Learning of Multiple Low Variance Tasks",
       "publication_year": 2020,
-      "publication_date": "2020-07-11",
-      "type": "preprint",
+      "publication_date": "2020-08-27",
+      "type": "conference-paper",
       "authors": [
         "Giulia Denevi",
         "Dimitris Stamos",
@@ -8748,11 +8853,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2007.05732",
-      "open_access_url": "http://arxiv.org/abs/2007.05732",
+      "venue": "Uncertainty in Artificial Intelligence",
+      "landing_page_url": "https://proceedings.mlr.press/v124/denevi20a.html",
+      "open_access_url": "https://proceedings.mlr.press/v124/denevi20a.html",
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W3028291898",
@@ -8777,7 +8882,7 @@
       "landing_page_url": "https://doi.org/10.1103/physrevb.102.125403",
       "open_access_url": "https://arxiv.org/abs/2005.09529",
       "is_retracted": false,
-      "cited_by_count": 68
+      "cited_by_count": 69
     },
     {
       "id": "https://openalex.org/W3035562355",
@@ -8796,11 +8901,11 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2006.06705",
       "open_access_url": "http://arxiv.org/abs/2006.06705",
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W3167471483",
@@ -8846,7 +8951,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.neucom.2019.12.137",
       "open_access_url": "https://doi.org/10.1016/j.neucom.2019.12.137",
       "is_retracted": false,
-      "cited_by_count": 19
+      "cited_by_count": 20
     },
     {
       "id": "https://openalex.org/W2980862352",
@@ -8869,7 +8974,7 @@
       "landing_page_url": "https://doi.org/10.1137/1.9781611976007.14",
       "open_access_url": "https://doi.org/10.1137/1.9781611976007.14",
       "is_retracted": false,
-      "cited_by_count": 62
+      "cited_by_count": 66
     },
     {
       "id": "https://openalex.org/W3131671908",
@@ -8881,7 +8986,7 @@
       "publication_date": "2020-12-14",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Daniela A. Parletta",
         "Andrea Paudice",
         "Massimiliano Pontil"
@@ -8890,11 +8995,11 @@
         "andrea-paudice",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/2012.07399",
       "open_access_url": "http://arxiv.org/abs/2012.07399",
       "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 8
     },
     {
       "id": "https://openalex.org/W3048623006",
@@ -8951,7 +9056,7 @@
       "landing_page_url": "http://dx.doi.org/10.3390/info11040202",
       "open_access_url": "http://dx.doi.org/10.3390/info11040202",
       "is_retracted": false,
-      "cited_by_count": 193
+      "cited_by_count": 194
     },
     {
       "id": "https://openalex.org/W3024713218",
@@ -8985,8 +9090,8 @@
       "doi": "10.48550/arxiv.2008.10857",
       "title": "The Advantage of Conditional Meta-Learning for Biased Regularization and Fine-Tuning",
       "publication_year": 2020,
-      "publication_date": "2020-08-25",
-      "type": "preprint",
+      "publication_date": "2020-12-06",
+      "type": "conference-paper",
       "authors": [
         "Giulia Denevi",
         "Massimiliano Pontil",
@@ -8995,11 +9100,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2008.10857",
-      "open_access_url": "http://arxiv.org/abs/2008.10857",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/0a716fe8c7745e51a3185fc8be6ca23a-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/0a716fe8c7745e51a3185fc8be6ca23a-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 43
+      "cited_by_count": 48
     },
     {
       "id": "https://openalex.org/W3034186152",
@@ -9008,8 +9113,8 @@
       "doi": "10.48550/arxiv.2002.03035",
       "title": "The Wasserstein Proximal Gradient Algorithm",
       "publication_year": 2020,
-      "publication_date": "2020-02-07",
-      "type": "preprint",
+      "publication_date": "2020-12-06",
+      "type": "conference-paper",
       "authors": [
         "Adil Salim",
         "Anna Korba",
@@ -9018,11 +9123,11 @@
       "member_ids": [
         "giulia-luise"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/2002.03035",
-      "open_access_url": "http://arxiv.org/abs/2002.03035",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/91cff01af640a24e7f9f7a5ab407889f-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/91cff01af640a24e7f9f7a5ab407889f-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 69
     },
     {
       "id": "https://openalex.org/W3185363497",
@@ -9093,7 +9198,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.neucom.2018.10.104",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 232
+      "cited_by_count": 236
     },
     {
       "id": "https://openalex.org/W2921560334",
@@ -9172,7 +9277,7 @@
       "landing_page_url": "http://dx.doi.org/10.3390/e21090898",
       "open_access_url": "http://dx.doi.org/10.3390/e21090898",
       "is_retracted": false,
-      "cited_by_count": 57
+      "cited_by_count": 59
     },
     {
       "id": "https://openalex.org/W2951095030",
@@ -9218,11 +9323,11 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1905.10155",
       "open_access_url": "http://arxiv.org/abs/1905.10155",
       "is_retracted": false,
-      "cited_by_count": 34
+      "cited_by_count": 37
     },
     {
       "id": "https://openalex.org/W2974487951",
@@ -9256,8 +9361,8 @@
       "doi": "10.48550/arxiv.1905.11902",
       "title": "Correlation Clustering with Adaptive Similarity Queries",
       "publication_year": 2019,
-      "publication_date": "2019-05-28",
-      "type": "preprint",
+      "publication_date": "2019-12-08",
+      "type": "conference-paper",
       "authors": [
         "Bressan, Marco",
         "Nicolò Cesa‐Bianchi",
@@ -9267,11 +9372,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1905.11902",
-      "open_access_url": "http://arxiv.org/abs/1905.11902",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/b0ba5c44aaf65f6ca34cf116e6d82ebf-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/b0ba5c44aaf65f6ca34cf116e6d82ebf-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 17
+      "cited_by_count": 18
     },
     {
       "id": "https://openalex.org/W2914959816",
@@ -9295,7 +9400,7 @@
       "landing_page_url": "https://doi.org/10.1109/jbhi.2019.2899218",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 137
+      "cited_by_count": 138
     },
     {
       "id": "https://openalex.org/W3185451999",
@@ -9340,7 +9445,7 @@
       "landing_page_url": "https://doi.org/10.1103/physrevlett.122.016601",
       "open_access_url": "https://research.manchester.ac.uk/en/publications/95435c52-57ff-4b0f-9f66-534968e5bf10",
       "is_retracted": false,
-      "cited_by_count": 74
+      "cited_by_count": 75
     },
     {
       "id": "https://openalex.org/W2950302787",
@@ -9368,7 +9473,7 @@
       "landing_page_url": "https://doi.org/10.1109/lra.2019.2899434",
       "open_access_url": "http://arxiv.org/abs/1809.09759",
       "is_retracted": false,
-      "cited_by_count": 98
+      "cited_by_count": 99
     },
     {
       "id": "https://openalex.org/W2298350760",
@@ -9412,9 +9517,9 @@
       ],
       "venue": "Progress in probability",
       "landing_page_url": "https://doi.org/10.1007/978-3-030-26391-1",
-      "open_access_url": "https://repozytorium.uw.edu.pl//handle/item/128827",
+      "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 5
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W2792248484",
@@ -9437,7 +9542,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-030-13453-2_1",
       "open_access_url": "http://arxiv.org/abs/1803.00992",
       "is_retracted": false,
-      "cited_by_count": 246
+      "cited_by_count": 259
     },
     {
       "id": "https://openalex.org/W2953907992",
@@ -9457,11 +9562,11 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1906.12077",
       "open_access_url": "http://arxiv.org/abs/1906.12077",
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W2924719072",
@@ -9481,11 +9586,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1903.11960",
       "open_access_url": "http://arxiv.org/abs/1903.11960",
       "is_retracted": false,
-      "cited_by_count": 586
+      "cited_by_count": 600
     },
     {
       "id": "https://openalex.org/W2954834570",
@@ -9499,17 +9604,17 @@
       "authors": [
         "Luca Oneto",
         "Michele Donini",
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1906.10673",
       "open_access_url": "http://arxiv.org/abs/1906.10673",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W2923966100",
@@ -9529,11 +9634,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1903.10399",
       "open_access_url": "http://arxiv.org/abs/1903.10399",
       "is_retracted": false,
-      "cited_by_count": 75
+      "cited_by_count": 105
     },
     {
       "id": "https://openalex.org/W2951013194",
@@ -9542,8 +9647,8 @@
       "doi": "10.48550/arxiv.1906.05082",
       "title": "Leveraging Labeled and Unlabeled Data for Consistent Fair Binary Classification",
       "publication_year": 2019,
-      "publication_date": "2019-06-12",
-      "type": "preprint",
+      "publication_date": "2019-12-08",
+      "type": "conference-paper",
       "authors": [
         "Evgenii Chzhen",
         "Denis, Christophe",
@@ -9554,11 +9659,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1906.05082",
-      "open_access_url": "http://arxiv.org/abs/1906.05082",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/ba51e6158bcaf80fd0d834950251e693-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/ba51e6158bcaf80fd0d834950251e693-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 43
+      "cited_by_count": 66
     },
     {
       "id": "https://openalex.org/W2918249320",
@@ -9579,11 +9684,11 @@
         "giulia-luise",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1903.00667",
       "open_access_url": "http://arxiv.org/abs/1903.00667",
       "is_retracted": false,
-      "cited_by_count": 14
+      "cited_by_count": 17
     },
     {
       "id": "https://openalex.org/W2967860686",
@@ -9609,7 +9714,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.eswa.2019.112869",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 109
+      "cited_by_count": 111
     },
     {
       "id": "https://openalex.org/W2921416117",
@@ -9663,7 +9768,7 @@
       "landing_page_url": "https://doi.org/10.1109/taffc.2019.2954118",
       "open_access_url": "http://hdl.handle.net/2318/1766129",
       "is_retracted": false,
-      "cited_by_count": 71
+      "cited_by_count": 73
     },
     {
       "id": "https://openalex.org/W2971285974",
@@ -9683,11 +9788,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10109899/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/e0e2b58d64fb37a2527329a5ce093d80-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/e0e2b58d64fb37a2527329a5ce093d80-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 66
+      "cited_by_count": 70
     },
     {
       "id": "https://openalex.org/W3013231899",
@@ -9710,7 +9815,7 @@
       "landing_page_url": "https://hdl.handle.net/11567/1086658",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "id": "https://openalex.org/W2945158450",
@@ -9761,7 +9866,7 @@
       "landing_page_url": "https://openreview.net/pdf?id=Ske6qJSKPH",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W2946937330",
@@ -9770,8 +9875,8 @@
       "doi": "10.48550/arxiv.1905.13194",
       "title": "Sinkhorn Barycenters with Free Support via Frank-Wolfe Algorithm",
       "publication_year": 2019,
-      "publication_date": "2019-05-30",
-      "type": "preprint",
+      "publication_date": "2019-12-08",
+      "type": "conference-paper",
       "authors": [
         "Giulia Luise",
         "Saverio Salzo",
@@ -9783,11 +9888,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1905.13194",
-      "open_access_url": "http://arxiv.org/abs/1905.13194",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/9f96f36b7aae3b1ff847c26ac94c604e-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/9f96f36b7aae3b1ff847c26ac94c604e-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 46
+      "cited_by_count": 55
     },
     {
       "id": "https://openalex.org/W2895786087",
@@ -9811,7 +9916,7 @@
       "landing_page_url": "https://doi.org/10.1145/3306618.3314255",
       "open_access_url": "http://arxiv.org/abs/1810.08683",
       "is_retracted": false,
-      "cited_by_count": 89
+      "cited_by_count": 90
     },
     {
       "id": "https://openalex.org/W2951095152",
@@ -9838,7 +9943,7 @@
       "landing_page_url": "https://doi.org/10.1109/tnsre.2019.2923060",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 214
+      "cited_by_count": 220
     },
     {
       "id": "https://openalex.org/W2987439976",
@@ -9903,17 +10008,17 @@
       "publication_date": "2019-02-05",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1902.01911",
       "open_access_url": "http://arxiv.org/abs/1902.01911",
       "is_retracted": false,
-      "cited_by_count": 12
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W2884603403",
@@ -9946,7 +10051,7 @@
       "landing_page_url": "http://dx.doi.org/10.3390/s18072310",
       "open_access_url": "http://dx.doi.org/10.3390/s18072310",
       "is_retracted": false,
-      "cited_by_count": 71
+      "cited_by_count": 73
     },
     {
       "id": "https://openalex.org/W2800907199",
@@ -9973,7 +10078,7 @@
       "landing_page_url": "https://doi.org/10.1093/cercor/bhy098",
       "open_access_url": "https://doi.org/10.1093/cercor/bhy098",
       "is_retracted": false,
-      "cited_by_count": 56
+      "cited_by_count": 55
     },
     {
       "id": "https://openalex.org/W2614012752",
@@ -9996,7 +10101,7 @@
       "landing_page_url": "https://doi.org/10.1214/17-aos1586",
       "open_access_url": "https://doi.org/10.1214/17-aos1586",
       "is_retracted": false,
-      "cited_by_count": 7
+      "cited_by_count": 6
     },
     {
       "id": "https://openalex.org/W2912769016",
@@ -10049,7 +10154,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.jbiomech.2018.01.008",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 40
+      "cited_by_count": 41
     },
     {
       "id": "https://openalex.org/W2891595829",
@@ -10059,7 +10164,7 @@
       "title": "Bilevel Learning of the Group Lasso Structure",
       "publication_year": 2018,
       "publication_date": "2018-12-03",
-      "type": "preprint",
+      "type": "conference-paper",
       "authors": [
         "Jordan Frécon",
         "Saverio Salzo",
@@ -10070,11 +10175,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": null,
-      "landing_page_url": "https://hal.archives-ouvertes.fr/hal-03774119",
-      "open_access_url": "https://hal.archives-ouvertes.fr/hal-03774119",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/56bd37d3a2fda0f2f41925019c81011d-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/56bd37d3a2fda0f2f41925019c81011d-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 6
     },
     {
       "id": "https://openalex.org/W2804529069",
@@ -10095,11 +10200,11 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1806.04910",
       "open_access_url": "http://arxiv.org/abs/1806.04910",
       "is_retracted": false,
-      "cited_by_count": 527
+      "cited_by_count": 422
     },
     {
       "id": "https://openalex.org/W2781803960",
@@ -10201,11 +10306,11 @@
       "member_ids": [
         "andrea-paudice"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1802.03041",
       "open_access_url": "http://arxiv.org/abs/1802.03041",
       "is_retracted": false,
-      "cited_by_count": 200
+      "cited_by_count": 207
     },
     {
       "id": "https://openalex.org/W2786908278",
@@ -10250,11 +10355,11 @@
         "giulia-luise",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1805.11897",
       "open_access_url": "http://arxiv.org/abs/1805.11897",
       "is_retracted": false,
-      "cited_by_count": 126
+      "cited_by_count": 148
     },
     {
       "id": "https://openalex.org/W2791646790",
@@ -10263,20 +10368,20 @@
       "doi": "10.48550/arxiv.1803.03934",
       "title": "Empirical bounds for functions with weak interactions",
       "publication_year": 2018,
-      "publication_date": "2018-03-11",
-      "type": "preprint",
+      "publication_date": "2018-07-03",
+      "type": "conference-paper",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1803.03934",
-      "open_access_url": "http://arxiv.org/abs/1803.03934",
+      "venue": "Conference on Learning Theory",
+      "landing_page_url": "https://proceedings.mlr.press/v75/maurer18a.html",
+      "open_access_url": "https://proceedings.mlr.press/v75/maurer18a.html",
       "is_retracted": false,
-      "cited_by_count": 5
+      "cited_by_count": 7
     },
     {
       "id": "https://openalex.org/W2788304950",
@@ -10285,8 +10390,8 @@
       "doi": "10.48550/arxiv.1802.08626",
       "title": "Empirical Risk Minimization under Fairness Constraints",
       "publication_year": 2018,
-      "publication_date": "2018-02-23",
-      "type": "preprint",
+      "publication_date": "2018-12-02",
+      "type": "conference-paper",
       "authors": [
         "Michele Donini",
         "Luca Oneto",
@@ -10297,11 +10402,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1802.08626",
-      "open_access_url": "http://arxiv.org/abs/1802.08626",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/83cdcec08fbf90370fcf53bdd56604ff-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/83cdcec08fbf90370fcf53bdd56604ff-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 285
+      "cited_by_count": 347
     },
     {
       "id": "https://openalex.org/W2808123587",
@@ -10323,11 +10428,11 @@
         "massimiliano-pontil",
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1806.04941",
       "open_access_url": "http://arxiv.org/abs/1806.04941",
       "is_retracted": false,
-      "cited_by_count": 2
+      "cited_by_count": 3
     },
     {
       "id": "https://openalex.org/W2892399540",
@@ -10517,8 +10622,8 @@
       "doi": "10.48550/arxiv.1803.08089",
       "title": "Incremental Learning-to-Learn with Statistical Guarantees",
       "publication_year": 2018,
-      "publication_date": "2018-03-21",
-      "type": "preprint",
+      "publication_date": "2018-08-06",
+      "type": "conference-paper",
       "authors": [
         "Giulia Denevi",
         "Carlo Ciliberto",
@@ -10528,11 +10633,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1803.08089",
-      "open_access_url": "http://arxiv.org/abs/1803.08089",
+      "venue": "Uncertainty in Artificial Intelligence",
+      "landing_page_url": "https://proceedings.mlr.press/r16/denevi18a.html",
+      "open_access_url": "https://proceedings.mlr.press/r16/denevi18a.html",
       "is_retracted": false,
-      "cited_by_count": 48
+      "cited_by_count": 51
     },
     {
       "id": "https://openalex.org/W2787835268",
@@ -10556,7 +10661,7 @@
       "landing_page_url": "https://doi.org/10.1145/3219819.3220121",
       "open_access_url": "http://arxiv.org/abs/1802.03987",
       "is_retracted": false,
-      "cited_by_count": 24
+      "cited_by_count": 25
     },
     {
       "id": "https://openalex.org/W2890870050",
@@ -10576,11 +10681,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10112123/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/b9a25e422ba96f7572089a00b838c3f8-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/b9a25e422ba96f7572089a00b838c3f8-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 91
+      "cited_by_count": 98
     },
     {
       "id": "https://openalex.org/W2753852770",
@@ -10604,7 +10709,7 @@
       "landing_page_url": "https://doi.org/10.1007/s11075-018-0568-1",
       "open_access_url": "http://arxiv.org/abs/1603.09273",
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 7
     },
     {
       "id": "https://openalex.org/W2888844977",
@@ -10630,7 +10735,7 @@
       "landing_page_url": "https://doi.org/10.1109/mesa.2018.8449150",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 426
+      "cited_by_count": 440
     },
     {
       "id": "https://openalex.org/W2889295853",
@@ -10682,7 +10787,7 @@
       "landing_page_url": "http://dx.doi.org/10.3390/s18103471",
       "open_access_url": "http://dx.doi.org/10.3390/s18103471",
       "is_retracted": false,
-      "cited_by_count": 42
+      "cited_by_count": 43
     },
     {
       "id": "https://openalex.org/W2886527610",
@@ -10766,7 +10871,7 @@
       "landing_page_url": "https://doi.org/10.1098/rspa.2017.0551",
       "open_access_url": "https://doi.org/10.1098/rspa.2017.0551",
       "is_retracted": false,
-      "cited_by_count": 692
+      "cited_by_count": 699
     },
     {
       "id": "https://openalex.org/W2963363565",
@@ -10836,11 +10941,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1712.06283",
       "open_access_url": "http://arxiv.org/abs/1712.06283",
       "is_retracted": false,
-      "cited_by_count": 19
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W2778538683",
@@ -10868,7 +10973,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.jbi.2017.12.012",
       "open_access_url": "https://doi.org/10.1016/j.jbi.2017.12.012",
       "is_retracted": false,
-      "cited_by_count": 91
+      "cited_by_count": 94
     },
     {
       "id": "https://openalex.org/W2775257828",
@@ -10918,7 +11023,7 @@
       "landing_page_url": "https://doi.org/10.21437/interspeech.2017-804",
       "open_access_url": "https://hal.science/hal-02166128",
       "is_retracted": false,
-      "cited_by_count": 4
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W2624786205",
@@ -11030,8 +11135,8 @@
       "doi": "10.48550/arxiv.1705.08118",
       "title": "Consistent Multitask Learning with Nonlinear Output Relations",
       "publication_year": 2017,
-      "publication_date": "2017-05-23",
-      "type": "preprint",
+      "publication_date": "2017-12-04",
+      "type": "conference-paper",
       "authors": [
         "Carlo Ciliberto",
         "Alessandro Rudi",
@@ -11042,8 +11147,8 @@
         "massimiliano-pontil"
       ],
       "venue": "neural information processing systems",
-      "landing_page_url": "https://papers.nips.cc/paper/6794-consistent-multitask-learning-with-nonlinear-output-relations.pdf",
-      "open_access_url": "http://arxiv.org/abs/1705.08118",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/b24d516bb65a5a58079f0f3526c87c57-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/b24d516bb65a5a58079f0f3526c87c57-Abstract.html",
       "is_retracted": false,
       "cited_by_count": 38
     },
@@ -11069,7 +11174,7 @@
       "landing_page_url": "https://doi.org/10.1145/3105760",
       "open_access_url": "https://doi.org/10.1145/3105760",
       "is_retracted": false,
-      "cited_by_count": 74
+      "cited_by_count": 75
     },
     {
       "id": "https://openalex.org/W2622274362",
@@ -11112,11 +11217,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1703.01785",
       "open_access_url": "http://arxiv.org/abs/1703.01785",
       "is_retracted": false,
-      "cited_by_count": 513
+      "cited_by_count": 552
     },
     {
       "id": "https://openalex.org/W2732937366",
@@ -11142,7 +11247,7 @@
       "landing_page_url": "https://doi.org/10.1109/tpami.2017.2723882",
       "open_access_url": "https://discovery.ucl.ac.uk/id/eprint/10065515/",
       "is_retracted": false,
-      "cited_by_count": 102
+      "cited_by_count": 101
     },
     {
       "id": "https://openalex.org/W2604829508",
@@ -11214,7 +11319,7 @@
       "landing_page_url": "https://doi.org/10.1007/s13171-017-0106-6",
       "open_access_url": "http://arxiv.org/abs/1601.01457",
       "is_retracted": false,
-      "cited_by_count": 43
+      "cited_by_count": 44
     },
     {
       "id": "https://openalex.org/W1953795971",
@@ -11236,7 +11341,7 @@
       "landing_page_url": "https://doi.org/10.1214/16-aos1437",
       "open_access_url": "https://doi.org/10.1214/16-aos1437",
       "is_retracted": false,
-      "cited_by_count": 93
+      "cited_by_count": 91
     },
     {
       "id": "https://openalex.org/W2902491602",
@@ -11286,7 +11391,7 @@
       "landing_page_url": "https://doi.org/10.1109/icce.2017.7889247",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 130
+      "cited_by_count": 131
     },
     {
       "id": "https://openalex.org/W2536746867",
@@ -11309,7 +11414,7 @@
       "landing_page_url": "https://doi.org/10.1142/s0219530516500202",
       "open_access_url": "http://arxiv.org/abs/1410.6847",
       "is_retracted": false,
-      "cited_by_count": 23
+      "cited_by_count": 21
     },
     {
       "id": "https://openalex.org/W2736654227",
@@ -11328,7 +11433,7 @@
       "member_ids": [
         "saverio-salzo"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1707.05609",
       "open_access_url": "http://arxiv.org/abs/1707.05609",
       "is_retracted": false,
@@ -11355,7 +11460,7 @@
       "landing_page_url": "https://doi.org/10.3389/fnins.2017.00062",
       "open_access_url": "https://doi.org/10.3389/fnins.2017.00062",
       "is_retracted": false,
-      "cited_by_count": 41
+      "cited_by_count": 40
     },
     {
       "id": "https://openalex.org/W2896955158",
@@ -11428,7 +11533,7 @@
       "landing_page_url": "https://doi.org/10.1145/3128572.3140451",
       "open_access_url": "http://arxiv.org/abs/1708.08689",
       "is_retracted": false,
-      "cited_by_count": 770
+      "cited_by_count": 771
     },
     {
       "id": "https://openalex.org/W2555008851",
@@ -11506,7 +11611,7 @@
       "landing_page_url": "https://doi.org/10.1109/embc.2016.7591950",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 66
+      "cited_by_count": 67
     },
     {
       "id": "https://openalex.org/W1762703698",
@@ -11528,7 +11633,7 @@
       "landing_page_url": "https://doi.org/10.1214/15-aihp705",
       "open_access_url": "https://hal.science/hal-03541879v1",
       "is_retracted": false,
-      "cited_by_count": 119
+      "cited_by_count": 117
     },
     {
       "id": "https://openalex.org/W2414741436",
@@ -11540,17 +11645,17 @@
       "publication_date": "2016-06-05",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1606.01487",
       "open_access_url": "http://arxiv.org/abs/1606.01487",
       "is_retracted": false,
-      "cited_by_count": 8
+      "cited_by_count": 10
     },
     {
       "id": "https://openalex.org/W2524946712",
@@ -11572,7 +11677,7 @@
       "landing_page_url": "https://doi.org/10.3150/15-bej730",
       "open_access_url": "https://doi.org/10.3150/15-bej730",
       "is_retracted": false,
-      "cited_by_count": 385
+      "cited_by_count": 384
     },
     {
       "id": "https://openalex.org/W2554146567",
@@ -11621,7 +11726,7 @@
       "landing_page_url": "https://doi.org/10.1142/s0219530516400054",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 15
+      "cited_by_count": 13
     },
     {
       "id": "https://openalex.org/W1539641106",
@@ -11653,8 +11758,8 @@
       "doi": "10.48550/arxiv.1601.00449",
       "title": "Fitting Spectral Decay with the $k$-Support Norm",
       "publication_year": 2016,
-      "publication_date": "2016-01-04",
-      "type": "preprint",
+      "publication_date": "2016-05-02",
+      "type": "conference-paper",
       "authors": [
         "McDonald, Andrew M.",
         "Massimiliano Pontil",
@@ -11663,11 +11768,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1601.00449",
-      "open_access_url": "http://arxiv.org/abs/1601.00449",
+      "venue": "International Conference on Artificial Intelligence and Statistics",
+      "landing_page_url": "https://proceedings.mlr.press/v51/mcdonald16.html",
+      "open_access_url": "https://proceedings.mlr.press/v51/mcdonald16.html",
       "is_retracted": false,
-      "cited_by_count": 10
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W2293273356",
@@ -11711,11 +11816,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/1515844/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/d46e1fcf4c07ce4a69ee07e4134bcef1-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/d46e1fcf4c07ce4a69ee07e4134bcef1-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 16
+      "cited_by_count": 19
     },
     {
       "id": "https://openalex.org/W2498385754",
@@ -11835,7 +11940,7 @@
       "landing_page_url": "https://doi.org/10.1109/tsp.2016.2516962",
       "open_access_url": "https://arxiv.org/abs/1504.05854",
       "is_retracted": false,
-      "cited_by_count": 12
+      "cited_by_count": 13
     },
     {
       "id": "https://openalex.org/W2344933400",
@@ -11882,11 +11987,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1610.08628",
       "open_access_url": "http://arxiv.org/abs/1610.08628",
       "is_retracted": false,
-      "cited_by_count": 53
+      "cited_by_count": 57
     },
     {
       "id": "https://openalex.org/W152374499",
@@ -11909,7 +12014,7 @@
       "landing_page_url": "https://doi.org/10.1007/s00440-016-0736-y",
       "open_access_url": "http://arxiv.org/abs/1412.8132",
       "is_retracted": false,
-      "cited_by_count": 146
+      "cited_by_count": 141
     },
     {
       "id": "https://openalex.org/W2548809857",
@@ -12163,7 +12268,7 @@
       "landing_page_url": "https://drops.dagstuhl.de/entities/document/10.4230/DagRep.5.4.18",
       "open_access_url": "https://drops.dagstuhl.de/entities/document/10.4230/DagRep.5.4.18",
       "is_retracted": false,
-      "cited_by_count": 27
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W2294844755",
@@ -12345,18 +12450,18 @@
       "publication_date": "2014-02-08",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil",
         "Bernardino Romera‐Paredes"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1402.1864",
       "open_access_url": "http://arxiv.org/abs/1402.1864",
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 21
     },
     {
       "id": "https://openalex.org/W2043118903",
@@ -12378,7 +12483,7 @@
       "landing_page_url": "https://doi.org/10.1214/14-ejs883",
       "open_access_url": "https://doi.org/10.1214/14-ejs883",
       "is_retracted": false,
-      "cited_by_count": 29
+      "cited_by_count": 30
     },
     {
       "id": "https://openalex.org/W2027860796",
@@ -12424,7 +12529,7 @@
       "landing_page_url": "https://doi.org/10.3150/12-bej487",
       "open_access_url": "https://doi.org/10.3150/12-bej487",
       "is_retracted": false,
-      "cited_by_count": 209
+      "cited_by_count": 207
     },
     {
       "id": "https://openalex.org/W2295558268",
@@ -12473,7 +12578,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-319-10605-2_44",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 48
+      "cited_by_count": 47
     },
     {
       "id": "https://openalex.org/W2075667151",
@@ -12518,23 +12623,23 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1403.1481",
       "open_access_url": "http://arxiv.org/abs/1403.1481",
       "is_retracted": false,
-      "cited_by_count": 39,
+      "cited_by_count": 30,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W2964308881",
           "source_url": "https://openalex.org/W2964308881",
-          "venue": "arXiv (Cornell University)",
+          "venue": null,
           "doi": "10.5555/2946645.3053437",
-          "open_access_url": "https://arxiv.org/pdf/1512.08204v1"
+          "open_access_url": null
         },
         {
           "id": "https://openalex.org/W4297683377",
           "source_url": "https://openalex.org/W4297683377",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "doi": "10.48550/arxiv.1512.08204",
           "open_access_url": "http://arxiv.org/abs/1512.08204"
         }
@@ -12604,11 +12709,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/1494953/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2014/hash/874b45af5674e42a16712f45e0bcf852-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2014/hash/874b45af5674e42a16712f45e0bcf852-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 51
+      "cited_by_count": 50
     },
     {
       "id": "https://openalex.org/W2031261368",
@@ -12655,7 +12760,7 @@
       "landing_page_url": "http://hdl.handle.net/11567/791622",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W2104050041",
@@ -12664,8 +12769,8 @@
       "doi": "10.48550/arxiv.1307.4653",
       "title": "A New Convex Relaxation for Tensor Completion",
       "publication_year": 2013,
-      "publication_date": "2013-07-17",
-      "type": "preprint",
+      "publication_date": "2013-12-05",
+      "type": "conference-paper",
       "authors": [
         "Bernardino Romera‐Paredes",
         "Massimiliano Pontil"
@@ -12673,11 +12778,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1307.4653",
-      "open_access_url": "http://arxiv.org/abs/1307.4653",
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/c26820b8a4c1b3c2aa868d6d57e14a79-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/c26820b8a4c1b3c2aa868d6d57e14a79-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 184
+      "cited_by_count": 178
     },
     {
       "id": "https://openalex.org/W2019786292",
@@ -12701,7 +12806,7 @@
       "landing_page_url": "https://doi.org/10.1137/110844805",
       "open_access_url": "http://infoscience.epfl.ch/record/190939",
       "is_retracted": false,
-      "cited_by_count": 236
+      "cited_by_count": 245
     },
     {
       "id": "https://openalex.org/W2049438567",
@@ -12768,7 +12873,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-642-39140-8_10",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 8,
+      "cited_by_count": 5,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W2525916546",
@@ -12822,7 +12927,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/1393206/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 172
+      "cited_by_count": 156
     },
     {
       "id": "https://openalex.org/W1502742468",
@@ -12834,7 +12939,7 @@
       "publication_date": "2013-10-09",
       "type": "book-chapter",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Luca Baldassarre",
         "Charles A. Micchelli",
         "Massimiliano Pontil"
@@ -12846,7 +12951,30 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-642-41136-6_18",
       "open_access_url": "https://inria.hal.science/hal-00855984",
       "is_retracted": false,
-      "cited_by_count": 8
+      "cited_by_count": 7
+    },
+    {
+      "id": "https://openalex.org/W2135316123",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W2135316123",
+      "doi": "10.48550/arxiv.1209.0738",
+      "title": "Sparse coding for multitask and transfer learning",
+      "publication_year": 2013,
+      "publication_date": "2013-05-13",
+      "type": "conference-paper",
+      "authors": [
+        "Andreas Maurer",
+        "Massimiliano Pontil",
+        "Bernardino Romera‐Paredes"
+      ],
+      "member_ids": [
+        "massimiliano-pontil"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "landing_page_url": "https://proceedings.mlr.press/v28/maurer13.html",
+      "open_access_url": "https://proceedings.mlr.press/v28/maurer13.html",
+      "is_retracted": false,
+      "cited_by_count": 140
     },
     {
       "id": "https://openalex.org/W1747523053",
@@ -12867,7 +12995,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-0348-0490-5_20",
       "open_access_url": "http://arxiv.org/abs/1205.7060",
       "is_retracted": false,
-      "cited_by_count": 49
+      "cited_by_count": 51
     },
     {
       "id": "https://openalex.org/W2051390658",
@@ -12893,7 +13021,7 @@
       "landing_page_url": "https://doi.org/10.1109/fg.2013.6553779",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 38
+      "cited_by_count": 40
     },
     {
       "id": "https://openalex.org/W2168913574",
@@ -12917,12 +13045,12 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/1346018/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 21,
+      "cited_by_count": 16,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W2528033832",
           "source_url": "https://openalex.org/W2528033832",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "doi": "10.48550/arxiv.1106.5236",
           "open_access_url": "http://arxiv.org/abs/1106.5236"
         }
@@ -12951,7 +13079,7 @@
       "landing_page_url": "https://doi.org/10.1371/journal.pone.0037027",
       "open_access_url": "https://doi.org/10.1371/journal.pone.0037027",
       "is_retracted": false,
-      "cited_by_count": 719
+      "cited_by_count": 698
     },
     {
       "id": "https://openalex.org/W2160536246",
@@ -12977,7 +13105,7 @@
       "landing_page_url": "http://icml.cc/2012/papers/898.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 118
+      "cited_by_count": 73
     },
     {
       "id": "https://openalex.org/W2162162153",
@@ -12999,7 +13127,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10589-012-9476-9",
       "open_access_url": "https://arxiv.org/abs/1103.0414",
       "is_retracted": false,
-      "cited_by_count": 36
+      "cited_by_count": 33
     },
     {
       "id": "https://openalex.org/W2017053662",
@@ -13024,7 +13152,7 @@
       "landing_page_url": "https://doi.org/10.1371/annotation/ca85bf7a-7922-47d5-8bfb-bcdf25af8c72",
       "open_access_url": "https://doi.org/10.1371/annotation/ca85bf7a-7922-47d5-8bfb-bcdf25af8c72",
       "is_retracted": false,
-      "cited_by_count": 115
+      "cited_by_count": 111
     },
     {
       "id": "https://openalex.org/W1565096114",
@@ -13036,17 +13164,17 @@
       "publication_date": "2012-12-06",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1212.1496",
       "open_access_url": "http://arxiv.org/abs/1212.1496",
       "is_retracted": false,
-      "cited_by_count": 113,
+      "cited_by_count": 124,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W3021371465",
@@ -13124,7 +13252,7 @@
       "landing_page_url": "https://doi.org/10.68381/jca19062",
       "open_access_url": "https://doi.org/10.68381/jca19062",
       "is_retracted": false,
-      "cited_by_count": 149
+      "cited_by_count": 143
     },
     {
       "id": "https://openalex.org/W1898511152",
@@ -13149,7 +13277,7 @@
       "landing_page_url": "https://eprints.lancs.ac.uk/id/eprint/85022/",
       "open_access_url": "http://arxiv.org/abs/1206.4655",
       "is_retracted": false,
-      "cited_by_count": 96
+      "cited_by_count": 70
     },
     {
       "id": "https://openalex.org/W2110097068",
@@ -13173,33 +13301,10 @@
         "massimiliano-pontil"
       ],
       "venue": "neural information processing systems",
-      "landing_page_url": "https://papers.nips.cc/paper/4727-optimal-kernel-choice-for-large-scale-two-sample-tests.pdf",
-      "open_access_url": null,
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2012/hash/dbe272bab69f8e13f14b405e038deb64-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2012/hash/dbe272bab69f8e13f14b405e038deb64-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 830
-    },
-    {
-      "id": "https://openalex.org/W2135316123",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W2135316123",
-      "doi": "10.48550/arxiv.1209.0738",
-      "title": "Sparse coding for multitask and transfer learning",
-      "publication_year": 2012,
-      "publication_date": "2012-09-04",
-      "type": "preprint",
-      "authors": [
-        "Maurer, Andreas",
-        "Massimiliano Pontil",
-        "Bernardino Romera‐Paredes"
-      ],
-      "member_ids": [
-        "massimiliano-pontil"
-      ],
-      "venue": "arXiv (Cornell University)",
-      "landing_page_url": "http://arxiv.org/abs/1209.0738",
-      "open_access_url": "http://arxiv.org/abs/1209.0738",
-      "is_retracted": false,
-      "cited_by_count": 151
+      "cited_by_count": 859
     },
     {
       "id": "https://openalex.org/W1970289007",
@@ -13222,7 +13327,7 @@
       "landing_page_url": "https://doi.org/10.1109/prni.2012.31",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 73
+      "cited_by_count": 74
     },
     {
       "id": "https://openalex.org/W2104047946",
@@ -13280,7 +13385,7 @@
       "publication_date": "2011-04-07",
       "type": "preprint",
       "authors": [
-        "Argyriou, Andreas",
+        "Andreas A. Argyriou",
         "Charles A. Micchelli",
         "Massimiliano Pontil",
         "Lixin Shen",
@@ -13289,11 +13394,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1104.1436",
       "open_access_url": "http://arxiv.org/abs/1104.1436",
       "is_retracted": false,
-      "cited_by_count": 54
+      "cited_by_count": 56
     },
     {
       "id": "https://openalex.org/W2171255027",
@@ -13316,7 +13421,7 @@
       "landing_page_url": "https://doi.org/10.1214/11-aos894",
       "open_access_url": "https://doi.org/10.1214/11-aos894",
       "is_retracted": false,
-      "cited_by_count": 758
+      "cited_by_count": 764
     },
     {
       "id": "https://openalex.org/W1594011890",
@@ -13333,7 +13438,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/1110.5346",
       "open_access_url": "http://arxiv.org/abs/1110.5346",
       "is_retracted": false,
@@ -13362,7 +13467,7 @@
       "landing_page_url": "https://doi.org/10.1214/11-aos896",
       "open_access_url": "https://hal.science/hal-00652284v1",
       "is_retracted": false,
-      "cited_by_count": 440
+      "cited_by_count": 446
     },
     {
       "id": "https://openalex.org/W2073161164",
@@ -13384,7 +13489,7 @@
       "landing_page_url": "https://doi.org/10.1214/11-ejs601",
       "open_access_url": "https://doi.org/10.1214/11-ejs601",
       "is_retracted": false,
-      "cited_by_count": 73
+      "cited_by_count": 78
     },
     {
       "id": "https://openalex.org/W2039058965",
@@ -13408,7 +13513,7 @@
       "landing_page_url": "https://doi.org/10.1371/journal.pone.0016774",
       "open_access_url": "https://doi.org/10.1371/journal.pone.0016774",
       "is_retracted": false,
-      "cited_by_count": 105
+      "cited_by_count": 103
     },
     {
       "id": "https://openalex.org/W2166701319",
@@ -13432,7 +13537,7 @@
       "landing_page_url": "https://doi.org/10.1093/bioinformatics/btr638",
       "open_access_url": "https://doi.org/10.1093/bioinformatics/btr638",
       "is_retracted": false,
-      "cited_by_count": 872
+      "cited_by_count": 877
     },
     {
       "id": "https://openalex.org/W2128610923",
@@ -13455,7 +13560,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10444-011-9245-9",
       "open_access_url": "http://arxiv.org/abs/1010.0556",
       "is_retracted": false,
-      "cited_by_count": 79
+      "cited_by_count": 77
     },
     {
       "id": "https://openalex.org/W2167349346",
@@ -13477,7 +13582,7 @@
       "landing_page_url": "https://doi.org/10.1109/tit.2010.2069250",
       "open_access_url": "http://arxiv.org/abs/1002.0832",
       "is_retracted": false,
-      "cited_by_count": 100
+      "cited_by_count": 105
     },
     {
       "id": "https://openalex.org/W2150979613",
@@ -13498,9 +13603,9 @@
       ],
       "venue": "neural information processing systems",
       "landing_page_url": "http://shivani-agarwal.net/Teaching/E0371/Papers/nips10-structured-sparsity-penalty-functions.pdf",
-      "open_access_url": null,
+      "open_access_url": "http://shivani-agarwal.net/Teaching/E0371/Papers/nips10-structured-sparsity-penalty-functions.pdf",
       "is_retracted": false,
-      "cited_by_count": 57
+      "cited_by_count": 39
     },
     {
       "id": "https://openalex.org/W2015759564",
@@ -13522,7 +13627,7 @@
       "landing_page_url": "https://doi.org/10.1214/10-aos836",
       "open_access_url": "https://doi.org/10.1214/10-aos836",
       "is_retracted": false,
-      "cited_by_count": 96
+      "cited_by_count": 94
     },
     {
       "id": "https://openalex.org/W2154389918",
@@ -13545,7 +13650,7 @@
       "landing_page_url": "https://jmlr.csail.mit.edu/papers/volume11/argyriou10a/argyriou10a.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 82
+      "cited_by_count": 79
     },
     {
       "id": "https://openalex.org/W1786332878",
@@ -13557,17 +13662,17 @@
       "publication_date": "2009-07-21",
       "type": "preprint",
       "authors": [
-        "Maurer, Andreas",
+        "Andreas Maurer",
         "Massimiliano Pontil"
       ],
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/0907.3740",
       "open_access_url": "http://arxiv.org/abs/0907.3740",
       "is_retracted": false,
-      "cited_by_count": 554
+      "cited_by_count": 706
     },
     {
       "id": "https://openalex.org/W80752073",
@@ -13584,11 +13689,11 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "OpenGrey (Institut de l'Information Scientifique et Technique)",
-      "landing_page_url": "http://hdl.handle.net/10068/838899",
+      "venue": "HAL",
+      "landing_page_url": "https://hal.science/tel-00435917v1",
       "open_access_url": "https://hal.science/tel-00435917v1",
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W2144534642",
@@ -13611,7 +13716,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-1-84882-385-3_10",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 5
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W2162402626",
@@ -13656,11 +13761,11 @@
         "karim-lounici",
         "massimiliano-pontil"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/0903.1468",
       "open_access_url": "http://arxiv.org/abs/0903.1468",
       "is_retracted": false,
-      "cited_by_count": 313
+      "cited_by_count": 316
     },
     {
       "id": "https://openalex.org/W1568364756",
@@ -13694,7 +13799,7 @@
       "publication_date": "2008-08-13",
       "type": "conference-paper",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Andreas Maurer",
         "Massimiliano Pontil"
       ],
@@ -13705,7 +13810,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-540-87479-9_23",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 81
+      "cited_by_count": 78
     },
     {
       "id": "https://openalex.org/W2065180801",
@@ -13717,7 +13822,7 @@
       "publication_date": "2008-01-09",
       "type": "article",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Theodoros Evgeniou",
         "Massimiliano Pontil"
       ],
@@ -13728,7 +13833,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10994-007-5040-8",
       "open_access_url": "https://doi.org/10.1007/s10994-007-5040-8",
       "is_retracted": false,
-      "cited_by_count": 1762
+      "cited_by_count": 1748
     },
     {
       "id": "https://openalex.org/W1993177744",
@@ -13751,7 +13856,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10444-008-9072-9",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W2170535396",
@@ -13770,11 +13875,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/135668/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2008/hash/677e09724f0e2df9b6c000b75b5da10d-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2008/hash/677e09724f0e2df9b6c000b75b5da10d-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 37
+      "cited_by_count": 29
     },
     {
       "id": "https://openalex.org/W6713289",
@@ -13796,7 +13901,7 @@
       "landing_page_url": "https://doi.org/10.1007/978-3-540-87987-9_11",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W4375842777",
@@ -13813,7 +13918,7 @@
       "member_ids": [
         "karim-lounici"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "landing_page_url": "http://arxiv.org/abs/0811.2281",
       "open_access_url": "http://arxiv.org/abs/0811.2281",
       "is_retracted": false,
@@ -13839,7 +13944,7 @@
       "landing_page_url": "http://sedici.unlp.edu.ar/handle/10915/5576",
       "open_access_url": "http://sedici.unlp.edu.ar/handle/10915/5576",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W2139989320",
@@ -13858,11 +13963,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/135669/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2008/hash/d736bb10d83a904aefc1d6ce93dc54b8-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2008/hash/d736bb10d83a904aefc1d6ce93dc54b8-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 40
+      "cited_by_count": 36
     },
     {
       "id": "https://openalex.org/W2273608517",
@@ -13904,7 +14009,7 @@
       "landing_page_url": "https://doi.org/10.1214/08-ejs177",
       "open_access_url": "https://doi.org/10.1214/08-ejs177",
       "is_retracted": false,
-      "cited_by_count": 213,
+      "cited_by_count": 227,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W3100190044",
@@ -13937,7 +14042,7 @@
       "landing_page_url": "http://empslocal.ex.ac.uk/people/staff/yy267/JMLR-08.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 185
+      "cited_by_count": 180
     },
     {
       "id": "https://openalex.org/W2113484479",
@@ -13949,7 +14054,7 @@
       "publication_date": "2008-09-09",
       "type": "preprint",
       "authors": [
-        "Argyriou, Andreas",
+        "Andreas A. Argyriou",
         "Charles A. Micchelli",
         "Massimiliano Pontil"
       ],
@@ -13960,7 +14065,7 @@
       "landing_page_url": "https://jmlr.csail.mit.edu/papers/volume10/argyriou09a/argyriou09a.pdf",
       "open_access_url": "http://arxiv.org/abs/0809.1590",
       "is_retracted": false,
-      "cited_by_count": 194
+      "cited_by_count": 183
     },
     {
       "id": "https://openalex.org/W2127201883",
@@ -13983,7 +14088,7 @@
       "landing_page_url": "https://doi.org/10.1287/mksc.1070.0291",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 149
+      "cited_by_count": 145
     },
     {
       "id": "https://openalex.org/W2170563643",
@@ -14003,11 +14108,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/179062/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2007/hash/9872ed9fc22fc182d371c3e9ed316094-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2007/hash/9872ed9fc22fc182d371c3e9ed316094-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 265
+      "cited_by_count": 253
     },
     {
       "id": "https://openalex.org/W2099709648",
@@ -14030,7 +14135,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163481/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 9
+      "cited_by_count": 4
     },
     {
       "id": "https://openalex.org/W2109033859",
@@ -14052,7 +14157,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10994-006-0679-0",
       "open_access_url": "https://doi.org/10.1007/s10994-006-0679-0",
       "is_retracted": false,
-      "cited_by_count": 57
+      "cited_by_count": 53
     },
     {
       "id": "https://openalex.org/W2089752146",
@@ -14073,7 +14178,7 @@
       "landing_page_url": "https://doi.org/10.3103/s1066530707030040",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 31
+      "cited_by_count": 36
     },
     {
       "id": "https://openalex.org/W792521959",
@@ -14096,7 +14201,7 @@
       "landing_page_url": "https://doi.org/10.7551/mitpress/7443.003.0017",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 9
+      "cited_by_count": 8
     },
     {
       "id": "https://openalex.org/W2165644552",
@@ -14108,7 +14213,7 @@
       "publication_date": "2007-09-07",
       "type": "book-chapter",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Theodoros Evgeniou",
         "Massimiliano Pontil"
       ],
@@ -14119,7 +14224,16 @@
       "landing_page_url": "https://doi.org/10.7551/mitpress/7503.003.0010",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 1548
+      "cited_by_count": 1272,
+      "alternate_locations": [
+        {
+          "id": "https://openalex.org/W7237387453",
+          "source_url": "https://openalex.org/W7237387453",
+          "venue": "neural information processing systems",
+          "doi": null,
+          "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2006/hash/0afa92fc0f8a9cf051bf2961b06ac56b-Abstract.html"
+        }
+      ]
     },
     {
       "id": "https://openalex.org/W2059571389",
@@ -14141,7 +14255,7 @@
       "landing_page_url": "https://doi.org/10.1007/s10208-006-0237-y",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 161
+      "cited_by_count": 157
     },
     {
       "id": "https://openalex.org/W2117012462",
@@ -14163,7 +14277,16 @@
       "landing_page_url": "https://doi.org/10.7551/mitpress/7503.003.0077",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 69
+      "cited_by_count": 66,
+      "alternate_locations": [
+        {
+          "id": "https://openalex.org/W7237377395",
+          "source_url": "https://openalex.org/W7237377395",
+          "venue": "neural information processing systems",
+          "doi": null,
+          "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2006/hash/cc3d69ed781b16bce06687822ae56e6d-Abstract.html"
+        }
+      ]
     },
     {
       "id": "https://openalex.org/W2095981367",
@@ -14175,7 +14298,7 @@
       "publication_date": "2006-01-01",
       "type": "conference-paper",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Raphael Hauser",
         "Charles A. Micchelli",
         "Massimiliano Pontil"
@@ -14187,7 +14310,7 @@
       "landing_page_url": "https://doi.org/10.1145/1143844.1143850",
       "open_access_url": "https://ora.ox.ac.uk/objects/uuid:93e4c7b9-e8b9-4059-b15b-05ac4af5d140",
       "is_retracted": false,
-      "cited_by_count": 131
+      "cited_by_count": 127
     },
     {
       "id": "https://openalex.org/W173396443",
@@ -14214,7 +14337,7 @@
       "landing_page_url": "https://www.iro.umontreal.ca/%7Elisa/seminaires/21-02-2006-3.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 11
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W2272205360",
@@ -14237,7 +14360,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163479/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 7
+      "cited_by_count": 8
     },
     {
       "id": "https://openalex.org/W2133026717",
@@ -14256,11 +14379,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/184234/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2005/hash/42853a61b26fef79e2ae788d97356799-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2005/hash/42853a61b26fef79e2ae788d97356799-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 142
+      "cited_by_count": 140
     },
     {
       "id": "https://openalex.org/W2121114545",
@@ -14284,7 +14407,7 @@
       "landing_page_url": "https://doi.org/10.1109/cvpr.2001.990537",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 177
+      "cited_by_count": 79
     },
     {
       "id": "https://openalex.org/W2140069289",
@@ -14296,7 +14419,7 @@
       "publication_date": "2005-01-01",
       "type": "conference-paper",
       "authors": [
-        "Andreas Argyriou",
+        "Andreas A. Argyriou",
         "Charles A. Micchelli",
         "Massimiliano Pontil"
       ],
@@ -14307,7 +14430,7 @@
       "landing_page_url": "https://doi.org/10.1007/11503415_23",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 117
+      "cited_by_count": 115
     },
     {
       "id": "https://openalex.org/W2144752499",
@@ -14330,7 +14453,7 @@
       "landing_page_url": "http://aima.eecs.berkeley.edu/~russell/classes/cs294/f05/papers/evgeniou+al-2005.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 969
+      "cited_by_count": 986
     },
     {
       "id": "https://openalex.org/W2121033924",
@@ -14352,7 +14475,7 @@
       "landing_page_url": "http://jmlr.csail.mit.edu/papers/volume6/micchelli05a/micchelli05a.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 439
+      "cited_by_count": 426
     },
     {
       "id": "https://openalex.org/W1993793464",
@@ -14375,7 +14498,7 @@
       "landing_page_url": "https://doi.org/10.1145/1102351.1102390",
       "open_access_url": "http://discovery.ucl.ac.uk/13334/",
       "is_retracted": false,
-      "cited_by_count": 108
+      "cited_by_count": 110
     },
     {
       "id": "https://openalex.org/W2131542408",
@@ -14398,7 +14521,7 @@
       "landing_page_url": "http://jmlr.csail.mit.edu/papers/volume6/elisseeff05a/elisseeff05a.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 198
+      "cited_by_count": 228
     },
     {
       "id": "https://openalex.org/W2111895638",
@@ -14422,7 +14545,7 @@
       "landing_page_url": "https://doi.org/10.1016/j.patrec.2005.03.011",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 20
+      "cited_by_count": 21
     },
     {
       "id": "https://openalex.org/W1562931283",
@@ -14462,11 +14585,11 @@
       "member_ids": [
         "massimiliano-pontil"
       ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/158516/",
-      "open_access_url": null,
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2004/hash/c4f796afbc6267501964b46427b3f6ba-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2004/hash/c4f796afbc6267501964b46427b3f6ba-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 182
+      "cited_by_count": 168
     },
     {
       "id": "https://openalex.org/W2057312656",
@@ -14489,7 +14612,7 @@
       "landing_page_url": "https://doi.org/10.1023/b:mach.0000019805.88351.60",
       "open_access_url": "https://doi.org/10.1023/b:mach.0000019805.88351.60",
       "is_retracted": false,
-      "cited_by_count": 152
+      "cited_by_count": 149
     },
     {
       "id": "https://openalex.org/W2108763657",
@@ -14510,7 +14633,7 @@
       "landing_page_url": "https://doi.org/10.1109/igarss.2004.1369024",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 52
+      "cited_by_count": 53
     },
     {
       "id": "https://openalex.org/W2170981964",
@@ -14533,7 +14656,7 @@
       "landing_page_url": "https://doi.org/10.1109/tnn.2003.820841",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 159
+      "cited_by_count": 160
     },
     {
       "id": "https://openalex.org/W2115003579",
@@ -14555,7 +14678,7 @@
       "landing_page_url": "https://doi.org/10.1162/0899766052530802",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 669
+      "cited_by_count": 672
     },
     {
       "id": "https://openalex.org/W2143104527",
@@ -14577,7 +14700,7 @@
       "landing_page_url": "https://doi.org/10.1145/1014052.1014067",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 1766
+      "cited_by_count": 1743
     },
     {
       "id": "https://openalex.org/W2055979621",
@@ -14598,7 +14721,7 @@
       "landing_page_url": "https://doi.org/10.1016/s0885-064x(03)00033-5",
       "open_access_url": "https://doi.org/10.1016/s0885-064x(03)00033-5",
       "is_retracted": false,
-      "cited_by_count": 31
+      "cited_by_count": 29
     },
     {
       "id": "https://openalex.org/W2615520655",
@@ -14667,7 +14790,7 @@
       "landing_page_url": "https://doi.org/10.1016/s0031-3203(03)00061-x",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 151
+      "cited_by_count": 153
     },
     {
       "id": "https://openalex.org/W2152739562",
@@ -14691,7 +14814,7 @@
       "landing_page_url": "https://doi.org/10.1109/tkde.2003.1209008",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 52
+      "cited_by_count": 50
     },
     {
       "id": "https://openalex.org/W2736243182",
@@ -14736,7 +14859,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163483/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W19199171",
@@ -14805,31 +14928,6 @@
       "cited_by_count": 28
     },
     {
-      "id": "https://openalex.org/W2110822444",
-      "source": "OpenAlex",
-      "source_url": "https://openalex.org/W2110822444",
-      "doi": null,
-      "title": "Categorization by Learning and Combining Object Parts",
-      "publication_year": 2002,
-      "publication_date": "2002-01-01",
-      "type": "conference-paper",
-      "authors": [
-        "Bernd Heisele",
-        "Thomas Serre",
-        "Massimiliano Pontil",
-        "Thomas R. Vetter",
-        "Tomaso Poggio"
-      ],
-      "member_ids": [
-        "massimiliano-pontil"
-      ],
-      "venue": "UCL Discovery (University College London)",
-      "landing_page_url": "http://discovery.ucl.ac.uk/166267/",
-      "open_access_url": null,
-      "is_retracted": false,
-      "cited_by_count": 126
-    },
-    {
       "id": "https://openalex.org/W2161970352",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W2161970352",
@@ -14852,7 +14950,7 @@
       "landing_page_url": "https://doi.org/10.1016/s0031-3203(02)00039-0",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 104
+      "cited_by_count": 102
     },
     {
       "id": "https://openalex.org/W1488273591",
@@ -14875,7 +14973,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163507/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 18
+      "cited_by_count": 16
     },
     {
       "id": "https://openalex.org/W2104261917",
@@ -14897,7 +14995,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-45808-5_2",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 2
     },
     {
       "id": "https://openalex.org/W1528116714",
@@ -14931,7 +15029,7 @@
       "publication_date": "2002-11-11",
       "type": "conference-paper",
       "authors": [
-        "C. Nakajima",
+        "Chikahito Nakajima",
         "N. Itoh",
         "Massimiliano Pontil",
         "Tomaso Poggio"
@@ -14943,7 +15041,7 @@
       "landing_page_url": "https://doi.org/10.1109/icpr.2000.903035",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 17
+      "cited_by_count": 16
     },
     {
       "id": "https://openalex.org/W2042038728",
@@ -14967,7 +15065,7 @@
       "landing_page_url": "https://doi.org/10.1016/s0167-9473(01)00069-x",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 90
+      "cited_by_count": 93
     },
     {
       "id": "https://openalex.org/W1529313332",
@@ -14989,7 +15087,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-46014-4_31",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 10
+      "cited_by_count": 11
     },
     {
       "id": "https://openalex.org/W2116313179",
@@ -15040,6 +15138,31 @@
       "cited_by_count": 0
     },
     {
+      "id": "https://openalex.org/W2110822444",
+      "source": "OpenAlex",
+      "source_url": "https://openalex.org/W2110822444",
+      "doi": null,
+      "title": "Categorization by Learning and Combining Object Parts",
+      "publication_year": 2001,
+      "publication_date": "2001-01-01",
+      "type": "conference-paper",
+      "authors": [
+        "Bernd Heisele",
+        "Thomas Serre",
+        "Massimiliano Pontil",
+        "Thomas R. Vetter",
+        "Tomaso Poggio"
+      ],
+      "member_ids": [
+        "massimiliano-pontil"
+      ],
+      "venue": "neural information processing systems",
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2001/hash/05546b0e38ab9175cd905eebcc6ebb76-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2001/hash/05546b0e38ab9175cd905eebcc6ebb76-Abstract.html",
+      "is_retracted": false,
+      "cited_by_count": 94
+    },
+    {
       "id": "https://openalex.org/W2162642281",
       "source": "OpenAlex",
       "source_url": "https://openalex.org/W2162642281",
@@ -15060,7 +15183,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-45344-x_37",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 76
+      "cited_by_count": 71
     },
     {
       "id": "https://openalex.org/W1535753778",
@@ -15082,7 +15205,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-44673-7_12",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 694,
+      "cited_by_count": 645,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W1566162434",
@@ -15111,9 +15234,9 @@
       ],
       "venue": "Lecture notes in computer science",
       "landing_page_url": "https://doi.org/10.1007/3-540-40992-0_23",
-      "open_access_url": "http://hdl.handle.net/1721.1/7169",
+      "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 6
+      "cited_by_count": 5
     },
     {
       "id": "https://openalex.org/W1489125359",
@@ -15137,7 +15260,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163497/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 21
+      "cited_by_count": 15
     },
     {
       "id": "https://openalex.org/W1493269421",
@@ -15160,7 +15283,7 @@
       "landing_page_url": "https://doi.org/10.21236/ada459705",
       "open_access_url": "http://hdl.handle.net/1721.1/7229",
       "is_retracted": false,
-      "cited_by_count": 205
+      "cited_by_count": 194
     },
     {
       "id": "https://openalex.org/W2097839764",
@@ -15183,10 +15306,10 @@
         "massimiliano-pontil"
       ],
       "venue": "neural information processing systems",
-      "landing_page_url": "http://cbcl.mit.edu/publications/ps/feature.pdf",
-      "open_access_url": null,
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2000/hash/8c3039bd5842dca3d944faab91447818-Abstract.html",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2000/hash/8c3039bd5842dca3d944faab91447818-Abstract.html",
       "is_retracted": false,
-      "cited_by_count": 1167
+      "cited_by_count": 995
     },
     {
       "id": "https://openalex.org/W187881133",
@@ -15210,7 +15333,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163291/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 42
+      "cited_by_count": 38
     },
     {
       "id": "https://openalex.org/W2729576625",
@@ -15255,7 +15378,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-40992-0_24",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 59
+      "cited_by_count": 28
     },
     {
       "id": "https://openalex.org/W2104304521",
@@ -15267,7 +15390,7 @@
       "publication_date": "2000-01-01",
       "type": "conference-paper",
       "authors": [
-        "C. Nakajima",
+        "Chikahito Nakajima",
         "Massimiliano Pontil",
         "Tomaso Poggio"
       ],
@@ -15278,7 +15401,7 @@
       "landing_page_url": "https://doi.org/10.1109/ijcnn.2000.860771",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 35
+      "cited_by_count": 34
     },
     {
       "id": "https://openalex.org/W1500155487",
@@ -15300,9 +15423,9 @@
       ],
       "venue": "Defense Technical Information Center (DTIC)",
       "landing_page_url": "https://doi.org/10.21236/ada459706",
-      "open_access_url": "http://hdl.handle.net/1721.1/7230",
+      "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 27
+      "cited_by_count": 26
     },
     {
       "id": "https://openalex.org/W2110652811",
@@ -15325,7 +15448,7 @@
       "landing_page_url": "https://doi.org/10.1023/a:1018946025316",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 1302,
+      "cited_by_count": 1238,
       "alternate_locations": [
         {
           "id": "https://openalex.org/W2533558946",
@@ -15357,7 +15480,7 @@
       "landing_page_url": "https://doi.org/10.1023/a:1008110632619",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 97
+      "cited_by_count": 95
     },
     {
       "id": "https://openalex.org/W2160353894",
@@ -15380,7 +15503,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-46769-6_21",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 20
+      "cited_by_count": 18
     },
     {
       "id": "https://openalex.org/W2141038809",
@@ -15403,7 +15526,7 @@
       "landing_page_url": "http://hdl.handle.net/1721.1/7261",
       "open_access_url": "http://hdl.handle.net/1721.1/7261",
       "is_retracted": false,
-      "cited_by_count": 73
+      "cited_by_count": 53
     },
     {
       "id": "https://openalex.org/W2292650736",
@@ -15426,7 +15549,7 @@
       "landing_page_url": "https://www.elen.ucl.ac.be/Proceedings/esann/esannpdf/es1999-462.pdf",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 3
+      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W2121507443",
@@ -15448,7 +15571,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-46769-6_9",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 28
+      "cited_by_count": 26
     },
     {
       "id": "https://openalex.org/W1603082855",
@@ -15489,7 +15612,7 @@
       ],
       "venue": "OpenGrey (Institut de l'Information Scientifique et Technique)",
       "landing_page_url": "http://hdl.handle.net/10068/319236",
-      "open_access_url": "http://hdl.handle.net/10068/319236",
+      "open_access_url": null,
       "is_retracted": false,
       "cited_by_count": 0
     },
@@ -15505,7 +15628,7 @@
       "authors": [
         "N. Barabino",
         "Marco Pallavicini",
-        "ALESSANDRO PETROLINI",
+        "Alessandro Petrolini",
         "Massimiliano Pontil",
         "Alessandro Verri"
       ],
@@ -15516,7 +15639,7 @@
       "landing_page_url": "http://discovery.ucl.ac.uk/163490/",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 15
+      "cited_by_count": 12
     },
     {
       "id": "https://openalex.org/W2571441540",
@@ -15539,7 +15662,7 @@
       "landing_page_url": "http://hdl.handle.net/1721.1/7258",
       "open_access_url": "http://hdl.handle.net/1721.1/7258",
       "is_retracted": false,
-      "cited_by_count": 26
+      "cited_by_count": 24
     },
     {
       "id": "https://openalex.org/W2105250379",
@@ -15561,7 +15684,7 @@
       "landing_page_url": "https://doi.org/10.1162/089976698300017575",
       "open_access_url": "http://hdl.handle.net/1721.1/7246",
       "is_retracted": false,
-      "cited_by_count": 249
+      "cited_by_count": 236
     },
     {
       "id": "https://openalex.org/W1560691405",
@@ -15606,7 +15729,7 @@
       "landing_page_url": "https://doi.org/10.1109/34.683777",
       "open_access_url": null,
       "is_retracted": false,
-      "cited_by_count": 885
+      "cited_by_count": 890
     },
     {
       "id": "https://openalex.org/W275133072",
@@ -15675,7 +15798,7 @@
       "landing_page_url": "https://doi.org/10.1007/3-540-63508-4_136",
       "open_access_url": "https://doi.org/10.1007/3-540-63508-4_136",
       "is_retracted": false,
-      "cited_by_count": 1
+      "cited_by_count": 0
     },
     {
       "id": "https://openalex.org/W2262300271",
